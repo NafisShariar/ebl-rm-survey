@@ -1,0 +1,1286 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>EBL | Customer Experience Studio</title>
+<style>
+:root{--navy:#102c50;--navy2:#183e64;--yellow:#ffcf27;--bg:#f3f6fa;--ink:#172c44;--muted:#64748b;--line:#dfe6ef;--teal:#087b75;--red:#b83c42;--amber:#936400;--white:#fff;--shadow:0 4px 20px #19365708}*{box-sizing:border-box}body{margin:0;font:14px/1.5 'Segoe UI',Arial,sans-serif;background:var(--bg);color:var(--ink)}button,input,select,textarea{font:inherit}button{cursor:pointer}button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #7bb9ec;outline-offset:2px}button:disabled{opacity:.5;cursor:not-allowed}a{color:inherit} .shell{display:grid;grid-template-columns:254px minmax(0,1fr);min-height:100vh}.side{background:var(--navy);color:#e6edf5;position:sticky;top:0;height:100vh;overflow:auto;padding:25px 16px 18px}.brand{display:flex;align-items:center;gap:12px;padding:0 8px 23px;border-bottom:1px solid #ffffff24}.brandmark{font-size:23px;font-weight:850;letter-spacing:-1px;background:var(--yellow);color:var(--navy);padding:8px 11px;border-radius:10px}.brand strong{display:block;font-size:14px}.brand small{color:#a9bbce;font-size:11px}.navgroup{font-size:10px;color:#9fb4cb;letter-spacing:1.3px;font-weight:700;margin:23px 12px 6px;text-transform:uppercase}.nav{display:flex;align-items:center;gap:11px;color:#d8e4f0;background:transparent;border:0;width:100%;padding:11px 12px;text-align:left;border-radius:7px;font-size:13px;margin:2px 0}.nav svg{width:18px;height:18px;flex-shrink:0}.nav:hover{background:#ffffff12}.nav.active{background:#244c74;color:white;box-shadow:inset 3px 0 var(--yellow)}.sidefoot{padding:18px 10px 0;color:#a9bbce;font-size:11px;border-top:1px solid #ffffff24;margin-top:18px}.main{min-width:0}.topbar{height:68px;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:0 28px;background:white;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}.breadcrumb{color:var(--muted);font-size:12px}.topright{display:flex;align-items:center;gap:12px}.demo{font-size:11px;font-weight:700;background:#fff4cc;color:#705000;border:1px solid #f2dda0;padding:5px 9px;border-radius:5px;white-space:nowrap}.avatar{display:grid;place-items:center;background:#e7eef7;color:var(--navy);width:34px;height:34px;border-radius:50%;font-weight:700}.content{padding:27px 28px 38px;max-width:1600px;margin:auto}.headline{display:flex;justify-content:space-between;align-items:flex-start;gap:14px;margin-bottom:20px}.eyebrow{color:var(--teal);font-size:11px;letter-spacing:1.5px;font-weight:750;text-transform:uppercase;margin-bottom:5px}h1{font-size:29px;letter-spacing:-.7px;line-height:1.2;margin:0 0 7px}h2{font-size:16px;margin:0 0 13px;letter-spacing:-.2px}h3{font-size:14px;margin:0 0 7px}p{margin:0 0 10px}.muted{color:var(--muted)}.small{font-size:12px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:36px;border:1px solid var(--line);border-radius:7px;padding:8px 13px;background:white;color:var(--ink);font-weight:650;white-space:nowrap;font-size:12px}.btn:hover{filter:brightness(.96)}.primary{background:var(--navy);color:white;border-color:var(--navy)}.yellow{background:var(--yellow);border-color:var(--yellow);color:var(--navy)}.danger{color:var(--red)}.controls{display:flex;align-items:flex-end;flex-wrap:wrap;gap:10px}.controls label{min-width:120px;flex:1}.controls .btn{flex:none}label{display:flex;flex-direction:column;gap:5px;color:var(--muted);font-size:12px;font-weight:650}input,select,textarea{width:100%;background:white;border:1px solid #cfd9e5;border-radius:7px;padding:9px 10px;color:var(--ink);min-width:0}input[type=checkbox]{width:auto;accent-color:var(--teal)}textarea{resize:vertical;min-height:80px}.card{background:white;border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);padding:18px;min-width:0}.grid{display:grid;gap:15px}.kpis{grid-template-columns:repeat(4,minmax(0,1fr));margin:16px 0}.kpi{display:flex;flex-direction:column;gap:9px}.kpi .number{font-size:29px;line-height:1.1;font-weight:750;letter-spacing:-1px}.kpi .klabel{font-size:12px;color:var(--muted);font-weight:650}.kpi .icon{width:34px;height:34px;border-radius:8px;background:#eaf2f9;color:var(--navy);display:grid;place-items:center}.icon svg{width:19px;height:19px}.krow{display:flex;justify-content:space-between;align-items:center;gap:6px}.two{grid-template-columns:1.3fr 1fr}.equal{grid-template-columns:1fr 1fr}.three{grid-template-columns:repeat(3,minmax(0,1fr))}.spaced{margin-top:16px}.cardhead{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px}.cardhead h2{margin:0}.pill{display:inline-block;font-size:11px;font-weight:650;padding:3px 8px;border-radius:5px;background:#e9eff6;color:#345572;white-space:nowrap}.pill.good{background:#e4f4ee;color:#11664b}.pill.warn{background:#fff2cf;color:#875d00}.pill.bad{background:#fbe8e7;color:#a5373c}.pill.info{background:#e7effb;color:#285796}.scroll{overflow:auto}.table{border-collapse:collapse;width:100%;font-size:12px;text-align:left}.table th{color:var(--muted);font-weight:650;font-size:11px;text-transform:uppercase;letter-spacing:.35px;background:#f6f8fb;white-space:nowrap}.table td,.table th{padding:11px 10px;border-bottom:1px solid #e8edf3;vertical-align:middle}.table tr:last-child td{border-bottom:0}.table tr:hover td{background:#f8fafc}.table td strong{font-size:12px}.stars{color:#bf8500;letter-spacing:1px;font-size:13px}.barline{display:grid;grid-template-columns:minmax(72px,1fr) 1.7fr 45px;gap:10px;align-items:center;margin:12px 0;font-size:12px}.track{height:9px;border-radius:20px;background:#edf1f6;overflow:hidden}.fill{height:100%;border-radius:20px;background:#258a88}.alert{border-left:3px solid var(--yellow);background:#fffbeb;padding:11px 14px;border-radius:5px;margin-bottom:15px;font-size:12px;color:#6c5720}.notice{padding:12px 14px;background:#eef4fa;border-radius:7px;color:#355774;font-size:12px}.tabrow{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}.tabrow button{border:1px solid var(--line);background:white;padding:7px 11px;border-radius:6px;font-size:12px;color:var(--muted)}.tabrow button.active{background:var(--navy);border-color:var(--navy);color:white}.row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.push{margin-left:auto}.empty{text-align:center;padding:28px;color:var(--muted)}.modalback{position:fixed;inset:0;background:#10243b88;z-index:50;display:grid;place-items:center;padding:18px}.modal{background:white;border-radius:14px;width:min(760px,100%);max-height:92vh;overflow:auto;padding:23px;box-shadow:0 18px 70px #14294155}.modal .close{border:0;background:#edf2f7;border-radius:6px;width:32px;height:32px;font-size:19px}.modalhead{display:flex;justify-content:space-between;align-items:center;margin-bottom:15px}.modalhead h2{margin:0;font-size:20px}.fields{display:grid;grid-template-columns:1fr 1fr;gap:13px}.fields .wide{grid-column:1/-1}.timeline{border-left:2px solid #dce7ed;padding-left:15px;margin-left:5px}.timeline div{margin:10px 0;position:relative;font-size:12px}.timeline div:before{content:'';position:absolute;left:-20px;top:6px;width:8px;height:8px;border-radius:50%;background:var(--teal)}.toast{position:fixed;right:20px;bottom:20px;z-index:90;background:#143c50;color:white;padding:13px 19px;border-radius:8px;box-shadow:0 8px 24px #0002;max-width:90vw}.phone{max-width:390px;width:100%;margin:auto;background:#fff;border:8px solid #18334e;border-radius:34px;overflow:hidden;box-shadow:0 14px 40px #16345125;min-height:610px}.phonehead{background:var(--yellow);padding:18px;color:var(--navy);display:flex;align-items:center;justify-content:space-between}.phonebody{padding:23px 19px}.phonefoot{padding:14px;text-align:center;font-size:10px;color:var(--muted)}.progress{height:5px;background:#edf0f4;border-radius:5px;overflow:hidden;margin:0 0 24px}.progress i{display:block;height:100%;background:var(--teal)}.rating{display:flex;justify-content:space-between;margin:10px 0}.rating button{border:0;background:none;font-size:35px;color:#c5ced9;padding:0 3px;line-height:1.2}.rating button.on{color:#e8ae13}.rating button span{display:block;font-size:11px;color:var(--muted)}.rmhero{text-align:center;margin:8px 0 22px}.rmhero .avatar{width:62px;height:62px;margin:auto auto 9px;font-size:21px}.qrpreview{text-align:center;background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px;max-width:280px;margin:0 auto}.qrpreview svg{width:170px;height:170px}.topper{border-top:12px solid var(--yellow);padding:20px 12px;text-align:center}.topper h2{font-size:23px;color:var(--navy)}.hero{background:linear-gradient(105deg,#102c50,#214c72);color:white;border:0;position:relative;overflow:hidden}.hero:after{content:'';position:absolute;right:-60px;top:-95px;width:260px;height:260px;border:35px solid #ffcf2729;border-radius:50%;pointer-events:none}.hero .muted{color:#c3d4e3}.hero .eyebrow{color:#ffda57}.formquestion{border:1px solid var(--line);border-radius:8px;padding:12px;margin-bottom:10px}.menu{display:none}.full{width:100%}.statline{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px solid var(--line)}.statline:last-child{border:0}.source{font-size:11px;color:var(--muted);margin-top:24px;border-top:1px solid var(--line);padding-top:13px}.chartsvg{width:100%;height:auto;display:block}.chartsvg text{fill:var(--muted);font-size:10px}.mini{display:flex;align-items:center;gap:8px}.mini .avatar{width:30px;height:30px;font-size:11px}.overdue{color:var(--red);font-weight:700}.nowrap{white-space:nowrap}.listcard{margin:10px 0}.mobile-only{display:none}@media(max-width:1100px){.shell{grid-template-columns:220px minmax(0,1fr)}.content{padding:20px}.kpis{grid-template-columns:repeat(2,1fr)}.two,.equal{grid-template-columns:1fr}.three{grid-template-columns:repeat(2,1fr)}}@media(max-width:720px){.shell{display:block}.side{position:fixed;inset:0 auto 0 0;width:245px;z-index:30;display:none;box-shadow:5px 0 30px #0004}.side.open{display:block}.menu{display:inline-flex}.topbar{padding:0 12px;height:62px}.topright .avatar,.breadcrumb{display:none}.topright{gap:6px}.content{padding:16px 12px}.headline{flex-direction:column}h1{font-size:24px}.kpis{gap:8px}.card{padding:13px}.three,.fields{grid-template-columns:1fr}.phone{min-height:560px}.topbar select{max-width:145px}.controls label{min-width:110px}.mobile-only{display:block}}@media print{body:has(.modalback) .shell{display:none!important}body:has(.modalback) .modal{width:100%;padding:0}body:has(.modalback) .modalback{display:block;padding:0}.side,.topbar,.headline .btn,.btn,.controls,.source{display:none!important}.shell{display:block}.content{padding:0}.card{box-shadow:none;break-inside:avoid}.modalback{position:static;background:white}.modal{box-shadow:none;max-height:none}.modalhead{display:none}}
+</style></head><body><div class="shell"><aside id="sidebar" class="side"></aside><main class="main"><header class="topbar"><div class="row"><button class="btn menu" onclick="document.getElementById('sidebar').classList.toggle('open')" aria-label="Open menu">☰</button><span class="breadcrumb" id="crumb">Workspace / Overview</span></div><div class="topright"><span class="demo">INTERACTIVE PROTOTYPE</span><select id="role" aria-label="Preview role" onchange="switchRole(this.value)" style="width:155px;padding:7px"><option>CX Officer</option><option>Branch Officer</option><option>VC Officer</option><option>Administrator</option><option>Management</option></select><div class="avatar">CX</div></div></header><div id="app" class="content"></div></main></div><div id="overlay"></div><div id="toast" class="toast" hidden></div>
+<script>
+const QRLib=(()=>{const modules={"QR8bitByte":function(require,module,exports){
+var QRMode = require('./QRMode');
+
+function QR8bitByte(data) {
+	this.mode = QRMode.MODE_8BIT_BYTE;
+	this.data = data;
+}
+
+QR8bitByte.prototype = {
+
+	getLength : function() {
+		return this.data.length;
+	},
+	
+	write : function(buffer) {
+		for (var i = 0; i < this.data.length; i++) {
+			// not JIS ...
+			buffer.put(this.data.charCodeAt(i), 8);
+		}
+	}
+};
+
+module.exports = QR8bitByte;
+
+},"QRBitBuffer":function(require,module,exports){
+function QRBitBuffer() {
+	this.buffer = [];
+	this.length = 0;
+}
+
+QRBitBuffer.prototype = {
+
+	get : function(index) {
+		var bufIndex = Math.floor(index / 8);
+		return ( (this.buffer[bufIndex] >>> (7 - index % 8) ) & 1) == 1;
+	},
+	
+	put : function(num, length) {
+		for (var i = 0; i < length; i++) {
+			this.putBit( ( (num >>> (length - i - 1) ) & 1) == 1);
+		}
+	},
+	
+	getLengthInBits : function() {
+		return this.length;
+	},
+	
+	putBit : function(bit) {
+	
+		var bufIndex = Math.floor(this.length / 8);
+		if (this.buffer.length <= bufIndex) {
+			this.buffer.push(0);
+		}
+	
+		if (bit) {
+			this.buffer[bufIndex] |= (0x80 >>> (this.length % 8) );
+		}
+	
+		this.length++;
+	}
+};
+
+module.exports = QRBitBuffer;
+
+},"QRErrorCorrectLevel":function(require,module,exports){
+module.exports = {
+	L : 1,
+	M : 0,
+	Q : 3,
+	H : 2
+};
+
+
+},"QRMaskPattern":function(require,module,exports){
+module.exports = {
+	PATTERN000 : 0,
+	PATTERN001 : 1,
+	PATTERN010 : 2,
+	PATTERN011 : 3,
+	PATTERN100 : 4,
+	PATTERN101 : 5,
+	PATTERN110 : 6,
+	PATTERN111 : 7
+};
+
+},"QRMath":function(require,module,exports){
+var QRMath = {
+
+	glog : function(n) {
+	
+		if (n < 1) {
+			throw new Error("glog(" + n + ")");
+		}
+		
+		return QRMath.LOG_TABLE[n];
+	},
+	
+	gexp : function(n) {
+	
+		while (n < 0) {
+			n += 255;
+		}
+	
+		while (n >= 256) {
+			n -= 255;
+		}
+	
+		return QRMath.EXP_TABLE[n];
+	},
+	
+	EXP_TABLE : new Array(256),
+	
+	LOG_TABLE : new Array(256)
+
+};
+	
+for (var i = 0; i < 8; i++) {
+	QRMath.EXP_TABLE[i] = 1 << i;
+}
+for (var i = 8; i < 256; i++) {
+	QRMath.EXP_TABLE[i] = QRMath.EXP_TABLE[i - 4]
+		^ QRMath.EXP_TABLE[i - 5]
+		^ QRMath.EXP_TABLE[i - 6]
+		^ QRMath.EXP_TABLE[i - 8];
+}
+for (var i = 0; i < 255; i++) {
+	QRMath.LOG_TABLE[QRMath.EXP_TABLE[i] ] = i;
+}
+
+module.exports = QRMath;
+
+},"QRMode":function(require,module,exports){
+module.exports = {
+    MODE_NUMBER :       1 << 0,
+    MODE_ALPHA_NUM :    1 << 1,
+    MODE_8BIT_BYTE :    1 << 2,
+    MODE_KANJI :        1 << 3
+};
+
+},"QRPolynomial":function(require,module,exports){
+var QRMath = require('./QRMath');
+
+function QRPolynomial(num, shift) {
+	if (num.length === undefined) {
+		throw new Error(num.length + "/" + shift);
+	}
+
+	var offset = 0;
+
+	while (offset < num.length && num[offset] === 0) {
+		offset++;
+	}
+
+	this.num = new Array(num.length - offset + shift);
+	for (var i = 0; i < num.length - offset; i++) {
+		this.num[i] = num[i + offset];
+	}
+}
+
+QRPolynomial.prototype = {
+
+	get : function(index) {
+		return this.num[index];
+	},
+	
+	getLength : function() {
+		return this.num.length;
+	},
+	
+	multiply : function(e) {
+	
+		var num = new Array(this.getLength() + e.getLength() - 1);
+	
+		for (var i = 0; i < this.getLength(); i++) {
+			for (var j = 0; j < e.getLength(); j++) {
+				num[i + j] ^= QRMath.gexp(QRMath.glog(this.get(i) ) + QRMath.glog(e.get(j) ) );
+			}
+		}
+	
+		return new QRPolynomial(num, 0);
+	},
+	
+	mod : function(e) {
+	
+		if (this.getLength() - e.getLength() < 0) {
+			return this;
+		}
+	
+		var ratio = QRMath.glog(this.get(0) ) - QRMath.glog(e.get(0) );
+	
+		var num = new Array(this.getLength() );
+		
+		for (var i = 0; i < this.getLength(); i++) {
+			num[i] = this.get(i);
+		}
+		
+		for (var x = 0; x < e.getLength(); x++) {
+			num[x] ^= QRMath.gexp(QRMath.glog(e.get(x) ) + ratio);
+		}
+	
+		// recursive call
+		return new QRPolynomial(num, 0).mod(e);
+	}
+};
+
+module.exports = QRPolynomial;
+
+},"QRRSBlock":function(require,module,exports){
+var QRErrorCorrectLevel = require('./QRErrorCorrectLevel');
+
+function QRRSBlock(totalCount, dataCount) {
+	this.totalCount = totalCount;
+	this.dataCount  = dataCount;
+}
+
+QRRSBlock.RS_BLOCK_TABLE = [
+
+	// L
+	// M
+	// Q
+	// H
+
+	// 1
+	[1, 26, 19],
+	[1, 26, 16],
+	[1, 26, 13],
+	[1, 26, 9],
+	
+	// 2
+	[1, 44, 34],
+	[1, 44, 28],
+	[1, 44, 22],
+	[1, 44, 16],
+
+	// 3
+	[1, 70, 55],
+	[1, 70, 44],
+	[2, 35, 17],
+	[2, 35, 13],
+
+	// 4		
+	[1, 100, 80],
+	[2, 50, 32],
+	[2, 50, 24],
+	[4, 25, 9],
+	
+	// 5
+	[1, 134, 108],
+	[2, 67, 43],
+	[2, 33, 15, 2, 34, 16],
+	[2, 33, 11, 2, 34, 12],
+	
+	// 6
+	[2, 86, 68],
+	[4, 43, 27],
+	[4, 43, 19],
+	[4, 43, 15],
+	
+	// 7		
+	[2, 98, 78],
+	[4, 49, 31],
+	[2, 32, 14, 4, 33, 15],
+	[4, 39, 13, 1, 40, 14],
+	
+	// 8
+	[2, 121, 97],
+	[2, 60, 38, 2, 61, 39],
+	[4, 40, 18, 2, 41, 19],
+	[4, 40, 14, 2, 41, 15],
+	
+	// 9
+	[2, 146, 116],
+	[3, 58, 36, 2, 59, 37],
+	[4, 36, 16, 4, 37, 17],
+	[4, 36, 12, 4, 37, 13],
+	
+	// 10		
+	[2, 86, 68, 2, 87, 69],
+	[4, 69, 43, 1, 70, 44],
+	[6, 43, 19, 2, 44, 20],
+	[6, 43, 15, 2, 44, 16],
+
+	// 11
+	[4, 101, 81],
+	[1, 80, 50, 4, 81, 51],
+	[4, 50, 22, 4, 51, 23],
+	[3, 36, 12, 8, 37, 13],
+
+	// 12
+	[2, 116, 92, 2, 117, 93],
+	[6, 58, 36, 2, 59, 37],
+	[4, 46, 20, 6, 47, 21],
+	[7, 42, 14, 4, 43, 15],
+
+	// 13
+	[4, 133, 107],
+	[8, 59, 37, 1, 60, 38],
+	[8, 44, 20, 4, 45, 21],
+	[12, 33, 11, 4, 34, 12],
+
+	// 14
+	[3, 145, 115, 1, 146, 116],
+	[4, 64, 40, 5, 65, 41],
+	[11, 36, 16, 5, 37, 17],
+	[11, 36, 12, 5, 37, 13],
+
+	// 15
+	[5, 109, 87, 1, 110, 88],
+	[5, 65, 41, 5, 66, 42],
+	[5, 54, 24, 7, 55, 25],
+	[11, 36, 12],
+
+	// 16
+	[5, 122, 98, 1, 123, 99],
+	[7, 73, 45, 3, 74, 46],
+	[15, 43, 19, 2, 44, 20],
+	[3, 45, 15, 13, 46, 16],
+
+	// 17
+	[1, 135, 107, 5, 136, 108],
+	[10, 74, 46, 1, 75, 47],
+	[1, 50, 22, 15, 51, 23],
+	[2, 42, 14, 17, 43, 15],
+
+	// 18
+	[5, 150, 120, 1, 151, 121],
+	[9, 69, 43, 4, 70, 44],
+	[17, 50, 22, 1, 51, 23],
+	[2, 42, 14, 19, 43, 15],
+
+	// 19
+	[3, 141, 113, 4, 142, 114],
+	[3, 70, 44, 11, 71, 45],
+	[17, 47, 21, 4, 48, 22],
+	[9, 39, 13, 16, 40, 14],
+
+	// 20
+	[3, 135, 107, 5, 136, 108],
+	[3, 67, 41, 13, 68, 42],
+	[15, 54, 24, 5, 55, 25],
+	[15, 43, 15, 10, 44, 16],
+
+	// 21
+	[4, 144, 116, 4, 145, 117],
+	[17, 68, 42],
+	[17, 50, 22, 6, 51, 23],
+	[19, 46, 16, 6, 47, 17],
+
+	// 22
+	[2, 139, 111, 7, 140, 112],
+	[17, 74, 46],
+	[7, 54, 24, 16, 55, 25],
+	[34, 37, 13],
+
+	// 23
+	[4, 151, 121, 5, 152, 122],
+	[4, 75, 47, 14, 76, 48],
+	[11, 54, 24, 14, 55, 25],
+	[16, 45, 15, 14, 46, 16],
+
+	// 24
+	[6, 147, 117, 4, 148, 118],
+	[6, 73, 45, 14, 74, 46],
+	[11, 54, 24, 16, 55, 25],
+	[30, 46, 16, 2, 47, 17],
+
+	// 25
+	[8, 132, 106, 4, 133, 107],
+	[8, 75, 47, 13, 76, 48],
+	[7, 54, 24, 22, 55, 25],
+	[22, 45, 15, 13, 46, 16],
+
+	// 26
+	[10, 142, 114, 2, 143, 115],
+	[19, 74, 46, 4, 75, 47],
+	[28, 50, 22, 6, 51, 23],
+	[33, 46, 16, 4, 47, 17],
+
+	// 27
+	[8, 152, 122, 4, 153, 123],
+	[22, 73, 45, 3, 74, 46],
+	[8, 53, 23, 26, 54, 24],
+	[12, 45, 15, 28, 46, 16],
+
+	// 28
+	[3, 147, 117, 10, 148, 118],
+	[3, 73, 45, 23, 74, 46],
+	[4, 54, 24, 31, 55, 25],
+	[11, 45, 15, 31, 46, 16],
+
+	// 29
+	[7, 146, 116, 7, 147, 117],
+	[21, 73, 45, 7, 74, 46],
+	[1, 53, 23, 37, 54, 24],
+	[19, 45, 15, 26, 46, 16],
+
+	// 30
+	[5, 145, 115, 10, 146, 116],
+	[19, 75, 47, 10, 76, 48],
+	[15, 54, 24, 25, 55, 25],
+	[23, 45, 15, 25, 46, 16],
+
+	// 31
+	[13, 145, 115, 3, 146, 116],
+	[2, 74, 46, 29, 75, 47],
+	[42, 54, 24, 1, 55, 25],
+	[23, 45, 15, 28, 46, 16],
+
+	// 32
+	[17, 145, 115],
+	[10, 74, 46, 23, 75, 47],
+	[10, 54, 24, 35, 55, 25],
+	[19, 45, 15, 35, 46, 16],
+
+	// 33
+	[17, 145, 115, 1, 146, 116],
+	[14, 74, 46, 21, 75, 47],
+	[29, 54, 24, 19, 55, 25],
+	[11, 45, 15, 46, 46, 16],
+
+	// 34
+	[13, 145, 115, 6, 146, 116],
+	[14, 74, 46, 23, 75, 47],
+	[44, 54, 24, 7, 55, 25],
+	[59, 46, 16, 1, 47, 17],
+
+	// 35
+	[12, 151, 121, 7, 152, 122],
+	[12, 75, 47, 26, 76, 48],
+	[39, 54, 24, 14, 55, 25],
+	[22, 45, 15, 41, 46, 16],
+
+	// 36
+	[6, 151, 121, 14, 152, 122],
+	[6, 75, 47, 34, 76, 48],
+	[46, 54, 24, 10, 55, 25],
+	[2, 45, 15, 64, 46, 16],
+
+	// 37
+	[17, 152, 122, 4, 153, 123],
+	[29, 74, 46, 14, 75, 47],
+	[49, 54, 24, 10, 55, 25],
+	[24, 45, 15, 46, 46, 16],
+
+	// 38
+	[4, 152, 122, 18, 153, 123],
+	[13, 74, 46, 32, 75, 47],
+	[48, 54, 24, 14, 55, 25],
+	[42, 45, 15, 32, 46, 16],
+
+	// 39
+	[20, 147, 117, 4, 148, 118],
+	[40, 75, 47, 7, 76, 48],
+	[43, 54, 24, 22, 55, 25],
+	[10, 45, 15, 67, 46, 16],
+
+	// 40
+	[19, 148, 118, 6, 149, 119],
+	[18, 75, 47, 31, 76, 48],
+	[34, 54, 24, 34, 55, 25],
+	[20, 45, 15, 61, 46, 16]
+];
+
+QRRSBlock.getRSBlocks = function(typeNumber, errorCorrectLevel) {
+	
+	var rsBlock = QRRSBlock.getRsBlockTable(typeNumber, errorCorrectLevel);
+	
+	if (rsBlock === undefined) {
+		throw new Error("bad rs block @ typeNumber:" + typeNumber + "/errorCorrectLevel:" + errorCorrectLevel);
+	}
+
+	var length = rsBlock.length / 3;
+	
+	var list = [];
+	
+	for (var i = 0; i < length; i++) {
+
+		var count = rsBlock[i * 3 + 0];
+		var totalCount = rsBlock[i * 3 + 1];
+		var dataCount  = rsBlock[i * 3 + 2];
+
+		for (var j = 0; j < count; j++) {
+			list.push(new QRRSBlock(totalCount, dataCount) );	
+		}
+	}
+	
+	return list;
+};
+
+QRRSBlock.getRsBlockTable = function(typeNumber, errorCorrectLevel) {
+
+	switch(errorCorrectLevel) {
+	case QRErrorCorrectLevel.L :
+		return QRRSBlock.RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 0];
+	case QRErrorCorrectLevel.M :
+		return QRRSBlock.RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 1];
+	case QRErrorCorrectLevel.Q :
+		return QRRSBlock.RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 2];
+	case QRErrorCorrectLevel.H :
+		return QRRSBlock.RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 3];
+	default :
+		return undefined;
+	}
+};
+
+module.exports = QRRSBlock;
+
+},"QRUtil":function(require,module,exports){
+var QRMode = require('./QRMode');
+var QRPolynomial = require('./QRPolynomial');
+var QRMath = require('./QRMath');
+var QRMaskPattern = require('./QRMaskPattern');
+
+var QRUtil = {
+
+    PATTERN_POSITION_TABLE : [
+        [],
+        [6, 18],
+        [6, 22],
+        [6, 26],
+        [6, 30],
+        [6, 34],
+        [6, 22, 38],
+        [6, 24, 42],
+        [6, 26, 46],
+        [6, 28, 50],
+        [6, 30, 54],        
+        [6, 32, 58],
+        [6, 34, 62],
+        [6, 26, 46, 66],
+        [6, 26, 48, 70],
+        [6, 26, 50, 74],
+        [6, 30, 54, 78],
+        [6, 30, 56, 82],
+        [6, 30, 58, 86],
+        [6, 34, 62, 90],
+        [6, 28, 50, 72, 94],
+        [6, 26, 50, 74, 98],
+        [6, 30, 54, 78, 102],
+        [6, 28, 54, 80, 106],
+        [6, 32, 58, 84, 110],
+        [6, 30, 58, 86, 114],
+        [6, 34, 62, 90, 118],
+        [6, 26, 50, 74, 98, 122],
+        [6, 30, 54, 78, 102, 126],
+        [6, 26, 52, 78, 104, 130],
+        [6, 30, 56, 82, 108, 134],
+        [6, 34, 60, 86, 112, 138],
+        [6, 30, 58, 86, 114, 142],
+        [6, 34, 62, 90, 118, 146],
+        [6, 30, 54, 78, 102, 126, 150],
+        [6, 24, 50, 76, 102, 128, 154],
+        [6, 28, 54, 80, 106, 132, 158],
+        [6, 32, 58, 84, 110, 136, 162],
+        [6, 26, 54, 82, 110, 138, 166],
+        [6, 30, 58, 86, 114, 142, 170]
+    ],
+
+    G15 : (1 << 10) | (1 << 8) | (1 << 5) | (1 << 4) | (1 << 2) | (1 << 1) | (1 << 0),
+    G18 : (1 << 12) | (1 << 11) | (1 << 10) | (1 << 9) | (1 << 8) | (1 << 5) | (1 << 2) | (1 << 0),
+    G15_MASK : (1 << 14) | (1 << 12) | (1 << 10)    | (1 << 4) | (1 << 1),
+
+    getBCHTypeInfo : function(data) {
+        var d = data << 10;
+        while (QRUtil.getBCHDigit(d) - QRUtil.getBCHDigit(QRUtil.G15) >= 0) {
+            d ^= (QRUtil.G15 << (QRUtil.getBCHDigit(d) - QRUtil.getBCHDigit(QRUtil.G15) ) );    
+        }
+        return ( (data << 10) | d) ^ QRUtil.G15_MASK;
+    },
+
+    getBCHTypeNumber : function(data) {
+        var d = data << 12;
+        while (QRUtil.getBCHDigit(d) - QRUtil.getBCHDigit(QRUtil.G18) >= 0) {
+            d ^= (QRUtil.G18 << (QRUtil.getBCHDigit(d) - QRUtil.getBCHDigit(QRUtil.G18) ) );    
+        }
+        return (data << 12) | d;
+    },
+
+    getBCHDigit : function(data) {
+
+        var digit = 0;
+
+        while (data !== 0) {
+            digit++;
+            data >>>= 1;
+        }
+
+        return digit;
+    },
+
+    getPatternPosition : function(typeNumber) {
+        return QRUtil.PATTERN_POSITION_TABLE[typeNumber - 1];
+    },
+
+    getMask : function(maskPattern, i, j) {
+        
+        switch (maskPattern) {
+            
+        case QRMaskPattern.PATTERN000 : return (i + j) % 2 === 0;
+        case QRMaskPattern.PATTERN001 : return i % 2 === 0;
+        case QRMaskPattern.PATTERN010 : return j % 3 === 0;
+        case QRMaskPattern.PATTERN011 : return (i + j) % 3 === 0;
+        case QRMaskPattern.PATTERN100 : return (Math.floor(i / 2) + Math.floor(j / 3) ) % 2 === 0;
+        case QRMaskPattern.PATTERN101 : return (i * j) % 2 + (i * j) % 3 === 0;
+        case QRMaskPattern.PATTERN110 : return ( (i * j) % 2 + (i * j) % 3) % 2 === 0;
+        case QRMaskPattern.PATTERN111 : return ( (i * j) % 3 + (i + j) % 2) % 2 === 0;
+
+        default :
+            throw new Error("bad maskPattern:" + maskPattern);
+        }
+    },
+
+    getErrorCorrectPolynomial : function(errorCorrectLength) {
+
+        var a = new QRPolynomial([1], 0);
+
+        for (var i = 0; i < errorCorrectLength; i++) {
+            a = a.multiply(new QRPolynomial([1, QRMath.gexp(i)], 0) );
+        }
+
+        return a;
+    },
+
+    getLengthInBits : function(mode, type) {
+
+        if (1 <= type && type < 10) {
+
+            // 1 - 9
+
+            switch(mode) {
+            case QRMode.MODE_NUMBER     : return 10;
+            case QRMode.MODE_ALPHA_NUM  : return 9;
+            case QRMode.MODE_8BIT_BYTE  : return 8;
+            case QRMode.MODE_KANJI      : return 8;
+            default :
+                throw new Error("mode:" + mode);
+            }
+
+        } else if (type < 27) {
+
+            // 10 - 26
+
+            switch(mode) {
+            case QRMode.MODE_NUMBER     : return 12;
+            case QRMode.MODE_ALPHA_NUM  : return 11;
+            case QRMode.MODE_8BIT_BYTE  : return 16;
+            case QRMode.MODE_KANJI      : return 10;
+            default :
+                throw new Error("mode:" + mode);
+            }
+
+        } else if (type < 41) {
+
+            // 27 - 40
+
+            switch(mode) {
+            case QRMode.MODE_NUMBER     : return 14;
+            case QRMode.MODE_ALPHA_NUM  : return 13;
+            case QRMode.MODE_8BIT_BYTE  : return 16;
+            case QRMode.MODE_KANJI      : return 12;
+            default :
+                throw new Error("mode:" + mode);
+            }
+
+        } else {
+            throw new Error("type:" + type);
+        }
+    },
+
+    getLostPoint : function(qrCode) {
+        
+        var moduleCount = qrCode.getModuleCount();
+        var lostPoint = 0;
+        var row = 0; 
+        var col = 0;
+
+        
+        // LEVEL1
+        
+        for (row = 0; row < moduleCount; row++) {
+
+            for (col = 0; col < moduleCount; col++) {
+
+                var sameCount = 0;
+                var dark = qrCode.isDark(row, col);
+
+                for (var r = -1; r <= 1; r++) {
+
+                    if (row + r < 0 || moduleCount <= row + r) {
+                        continue;
+                    }
+
+                    for (var c = -1; c <= 1; c++) {
+
+                        if (col + c < 0 || moduleCount <= col + c) {
+                            continue;
+                        }
+
+                        if (r === 0 && c === 0) {
+                            continue;
+                        }
+
+                        if (dark === qrCode.isDark(row + r, col + c) ) {
+                            sameCount++;
+                        }
+                    }
+                }
+
+                if (sameCount > 5) {
+                    lostPoint += (3 + sameCount - 5);
+                }
+            }
+        }
+
+        // LEVEL2
+
+        for (row = 0; row < moduleCount - 1; row++) {
+            for (col = 0; col < moduleCount - 1; col++) {
+                var count = 0;
+                if (qrCode.isDark(row,     col    ) ) count++;
+                if (qrCode.isDark(row + 1, col    ) ) count++;
+                if (qrCode.isDark(row,     col + 1) ) count++;
+                if (qrCode.isDark(row + 1, col + 1) ) count++;
+                if (count === 0 || count === 4) {
+                    lostPoint += 3;
+                }
+            }
+        }
+
+        // LEVEL3
+
+        for (row = 0; row < moduleCount; row++) {
+            for (col = 0; col < moduleCount - 6; col++) {
+                if (qrCode.isDark(row, col) && 
+                        !qrCode.isDark(row, col + 1) && 
+                         qrCode.isDark(row, col + 2) && 
+                         qrCode.isDark(row, col + 3) && 
+                         qrCode.isDark(row, col + 4) && 
+                        !qrCode.isDark(row, col + 5) && 
+                         qrCode.isDark(row, col + 6) ) {
+                    lostPoint += 40;
+                }
+            }
+        }
+
+        for (col = 0; col < moduleCount; col++) {
+            for (row = 0; row < moduleCount - 6; row++) {
+                if (qrCode.isDark(row, col) &&
+                        !qrCode.isDark(row + 1, col) &&
+                         qrCode.isDark(row + 2, col) &&
+                         qrCode.isDark(row + 3, col) &&
+                         qrCode.isDark(row + 4, col) &&
+                        !qrCode.isDark(row + 5, col) &&
+                         qrCode.isDark(row + 6, col) ) {
+                    lostPoint += 40;
+                }
+            }
+        }
+
+        // LEVEL4
+        
+        var darkCount = 0;
+
+        for (col = 0; col < moduleCount; col++) {
+            for (row = 0; row < moduleCount; row++) {
+                if (qrCode.isDark(row, col) ) {
+                    darkCount++;
+                }
+            }
+        }
+        
+        var ratio = Math.abs(100 * darkCount / moduleCount / moduleCount - 50) / 5;
+        lostPoint += ratio * 10;
+
+        return lostPoint;       
+    }
+
+};
+
+module.exports = QRUtil;
+
+},"index":function(require,module,exports){
+//---------------------------------------------------------------------
+// QRCode for JavaScript
+//
+// Copyright (c) 2009 Kazuhiko Arase
+//
+// URL: http://www.d-project.com/
+//
+// Licensed under the MIT license:
+//   http://www.opensource.org/licenses/mit-license.php
+//
+// The word "QR Code" is registered trademark of 
+// DENSO WAVE INCORPORATED
+//   http://www.denso-wave.com/qrcode/faqpatent-e.html
+//
+//---------------------------------------------------------------------
+// Modified to work in node for this project (and some refactoring)
+//---------------------------------------------------------------------
+
+var QR8bitByte = require('./QR8bitByte');
+var QRUtil = require('./QRUtil');
+var QRPolynomial = require('./QRPolynomial');
+var QRRSBlock = require('./QRRSBlock');
+var QRBitBuffer = require('./QRBitBuffer');
+
+function QRCode(typeNumber, errorCorrectLevel) {
+	this.typeNumber = typeNumber;
+	this.errorCorrectLevel = errorCorrectLevel;
+	this.modules = null;
+	this.moduleCount = 0;
+	this.dataCache = null;
+	this.dataList = [];
+}
+
+QRCode.prototype = {
+	
+	addData : function(data) {
+		var newData = new QR8bitByte(data);
+		this.dataList.push(newData);
+		this.dataCache = null;
+	},
+	
+	isDark : function(row, col) {
+		if (row < 0 || this.moduleCount <= row || col < 0 || this.moduleCount <= col) {
+			throw new Error(row + "," + col);
+		}
+		return this.modules[row][col];
+	},
+
+	getModuleCount : function() {
+		return this.moduleCount;
+	},
+	
+	make : function() {
+		// Calculate automatically typeNumber if provided is < 1
+		if (this.typeNumber < 1 ){
+			var typeNumber = 1;
+			for (typeNumber = 1; typeNumber < 40; typeNumber++) {
+				var rsBlocks = QRRSBlock.getRSBlocks(typeNumber, this.errorCorrectLevel);
+
+				var buffer = new QRBitBuffer();
+				var totalDataCount = 0;
+				for (var i = 0; i < rsBlocks.length; i++) {
+					totalDataCount += rsBlocks[i].dataCount;
+				}
+
+				for (var x = 0; x < this.dataList.length; x++) {
+					var data = this.dataList[x];
+					buffer.put(data.mode, 4);
+					buffer.put(data.getLength(), QRUtil.getLengthInBits(data.mode, typeNumber) );
+					data.write(buffer);
+				}
+				if (buffer.getLengthInBits() <= totalDataCount * 8)
+					break;
+			}
+			this.typeNumber = typeNumber;
+		}
+		this.makeImpl(false, this.getBestMaskPattern() );
+	},
+	
+	makeImpl : function(test, maskPattern) {
+		
+		this.moduleCount = this.typeNumber * 4 + 17;
+		this.modules = new Array(this.moduleCount);
+		
+		for (var row = 0; row < this.moduleCount; row++) {
+			
+			this.modules[row] = new Array(this.moduleCount);
+			
+			for (var col = 0; col < this.moduleCount; col++) {
+				this.modules[row][col] = null;//(col + row) % 3;
+			}
+		}
+	
+		this.setupPositionProbePattern(0, 0);
+		this.setupPositionProbePattern(this.moduleCount - 7, 0);
+		this.setupPositionProbePattern(0, this.moduleCount - 7);
+		this.setupPositionAdjustPattern();
+		this.setupTimingPattern();
+		this.setupTypeInfo(test, maskPattern);
+		
+		if (this.typeNumber >= 7) {
+			this.setupTypeNumber(test);
+		}
+	
+		if (this.dataCache === null) {
+			this.dataCache = QRCode.createData(this.typeNumber, this.errorCorrectLevel, this.dataList);
+		}
+	
+		this.mapData(this.dataCache, maskPattern);
+	},
+
+	setupPositionProbePattern : function(row, col)  {
+		
+		for (var r = -1; r <= 7; r++) {
+			
+			if (row + r <= -1 || this.moduleCount <= row + r) continue;
+			
+			for (var c = -1; c <= 7; c++) {
+				
+				if (col + c <= -1 || this.moduleCount <= col + c) continue;
+				
+				if ( (0 <= r && r <= 6 && (c === 0 || c === 6) ) || 
+                     (0 <= c && c <= 6 && (r === 0 || r === 6) ) || 
+                     (2 <= r && r <= 4 && 2 <= c && c <= 4) ) {
+					this.modules[row + r][col + c] = true;
+				} else {
+					this.modules[row + r][col + c] = false;
+				}
+			}		
+		}		
+	},
+	
+	getBestMaskPattern : function() {
+	
+		var minLostPoint = 0;
+		var pattern = 0;
+	
+		for (var i = 0; i < 8; i++) {
+			
+			this.makeImpl(true, i);
+	
+			var lostPoint = QRUtil.getLostPoint(this);
+	
+			if (i === 0 || minLostPoint >  lostPoint) {
+				minLostPoint = lostPoint;
+				pattern = i;
+			}
+		}
+	
+		return pattern;
+	},
+	
+	createMovieClip : function(target_mc, instance_name, depth) {
+	
+		var qr_mc = target_mc.createEmptyMovieClip(instance_name, depth);
+		var cs = 1;
+	
+		this.make();
+
+		for (var row = 0; row < this.modules.length; row++) {
+			
+			var y = row * cs;
+			
+			for (var col = 0; col < this.modules[row].length; col++) {
+	
+				var x = col * cs;
+				var dark = this.modules[row][col];
+			
+				if (dark) {
+					qr_mc.beginFill(0, 100);
+					qr_mc.moveTo(x, y);
+					qr_mc.lineTo(x + cs, y);
+					qr_mc.lineTo(x + cs, y + cs);
+					qr_mc.lineTo(x, y + cs);
+					qr_mc.endFill();
+				}
+			}
+		}
+		
+		return qr_mc;
+	},
+
+	setupTimingPattern : function() {
+		
+		for (var r = 8; r < this.moduleCount - 8; r++) {
+			if (this.modules[r][6] !== null) {
+				continue;
+			}
+			this.modules[r][6] = (r % 2 === 0);
+		}
+	
+		for (var c = 8; c < this.moduleCount - 8; c++) {
+			if (this.modules[6][c] !== null) {
+				continue;
+			}
+			this.modules[6][c] = (c % 2 === 0);
+		}
+	},
+	
+	setupPositionAdjustPattern : function() {
+	
+		var pos = QRUtil.getPatternPosition(this.typeNumber);
+		
+		for (var i = 0; i < pos.length; i++) {
+		
+			for (var j = 0; j < pos.length; j++) {
+			
+				var row = pos[i];
+				var col = pos[j];
+				
+				if (this.modules[row][col] !== null) {
+					continue;
+				}
+				
+				for (var r = -2; r <= 2; r++) {
+				
+					for (var c = -2; c <= 2; c++) {
+					
+						if (Math.abs(r) === 2 || 
+                            Math.abs(c) === 2 ||
+                            (r === 0 && c === 0) ) {
+							this.modules[row + r][col + c] = true;
+						} else {
+							this.modules[row + r][col + c] = false;
+						}
+					}
+				}
+			}
+		}
+	},
+	
+	setupTypeNumber : function(test) {
+	
+		var bits = QRUtil.getBCHTypeNumber(this.typeNumber);
+        var mod;
+	
+		for (var i = 0; i < 18; i++) {
+			mod = (!test && ( (bits >> i) & 1) === 1);
+			this.modules[Math.floor(i / 3)][i % 3 + this.moduleCount - 8 - 3] = mod;
+		}
+	
+		for (var x = 0; x < 18; x++) {
+			mod = (!test && ( (bits >> x) & 1) === 1);
+			this.modules[x % 3 + this.moduleCount - 8 - 3][Math.floor(x / 3)] = mod;
+		}
+	},
+	
+	setupTypeInfo : function(test, maskPattern) {
+	
+		var data = (this.errorCorrectLevel << 3) | maskPattern;
+		var bits = QRUtil.getBCHTypeInfo(data);
+        var mod;
+	
+		// vertical		
+		for (var v = 0; v < 15; v++) {
+	
+			mod = (!test && ( (bits >> v) & 1) === 1);
+	
+			if (v < 6) {
+				this.modules[v][8] = mod;
+			} else if (v < 8) {
+				this.modules[v + 1][8] = mod;
+			} else {
+				this.modules[this.moduleCount - 15 + v][8] = mod;
+			}
+		}
+	
+		// horizontal
+		for (var h = 0; h < 15; h++) {
+	
+			mod = (!test && ( (bits >> h) & 1) === 1);
+			
+			if (h < 8) {
+				this.modules[8][this.moduleCount - h - 1] = mod;
+			} else if (h < 9) {
+				this.modules[8][15 - h - 1 + 1] = mod;
+			} else {
+				this.modules[8][15 - h - 1] = mod;
+			}
+		}
+	
+		// fixed module
+		this.modules[this.moduleCount - 8][8] = (!test);
+	
+	},
+	
+	mapData : function(data, maskPattern) {
+		
+		var inc = -1;
+		var row = this.moduleCount - 1;
+		var bitIndex = 7;
+		var byteIndex = 0;
+		
+		for (var col = this.moduleCount - 1; col > 0; col -= 2) {
+	
+			if (col === 6) col--;
+	
+			while (true) {
+	
+				for (var c = 0; c < 2; c++) {
+					
+					if (this.modules[row][col - c] === null) {
+						
+						var dark = false;
+	
+						if (byteIndex < data.length) {
+							dark = ( ( (data[byteIndex] >>> bitIndex) & 1) === 1);
+						}
+	
+						var mask = QRUtil.getMask(maskPattern, row, col - c);
+	
+						if (mask) {
+							dark = !dark;
+						}
+						
+						this.modules[row][col - c] = dark;
+						bitIndex--;
+	
+						if (bitIndex === -1) {
+							byteIndex++;
+							bitIndex = 7;
+						}
+					}
+				}
+								
+				row += inc;
+	
+				if (row < 0 || this.moduleCount <= row) {
+					row -= inc;
+					inc = -inc;
+					break;
+				}
+			}
+		}
+		
+	}
+
+};
+
+QRCode.PAD0 = 0xEC;
+QRCode.PAD1 = 0x11;
+
+QRCode.createData = function(typeNumber, errorCorrectLevel, dataList) {
+	
+	var rsBlocks = QRRSBlock.getRSBlocks(typeNumber, errorCorrectLevel);
+	
+	var buffer = new QRBitBuffer();
+	
+	for (var i = 0; i < dataList.length; i++) {
+		var data = dataList[i];
+		buffer.put(data.mode, 4);
+		buffer.put(data.getLength(), QRUtil.getLengthInBits(data.mode, typeNumber) );
+		data.write(buffer);
+	}
+
+	// calc num max data.
+	var totalDataCount = 0;
+	for (var x = 0; x < rsBlocks.length; x++) {
+		totalDataCount += rsBlocks[x].dataCount;
+	}
+
+	if (buffer.getLengthInBits() > totalDataCount * 8) {
+		throw new Error("code length overflow. (" + 
+            buffer.getLengthInBits() + 
+            ">" +  
+            totalDataCount * 8 + 
+            ")");
+	}
+
+	// end code
+	if (buffer.getLengthInBits() + 4 <= totalDataCount * 8) {
+		buffer.put(0, 4);
+	}
+
+	// padding
+	while (buffer.getLengthInBits() % 8 !== 0) {
+		buffer.putBit(false);
+	}
+
+	// padding
+	while (true) {
+		
+		if (buffer.getLengthInBits() >= totalDataCount * 8) {
+			break;
+		}
+		buffer.put(QRCode.PAD0, 8);
+		
+		if (buffer.getLengthInBits() >= totalDataCount * 8) {
+			break;
+		}
+		buffer.put(QRCode.PAD1, 8);
+	}
+
+	return QRCode.createBytes(buffer, rsBlocks);
+};
+
+QRCode.createBytes = function(buffer, rsBlocks) {
+
+	var offset = 0;
+	
+	var maxDcCount = 0;
+	var maxEcCount = 0;
+	
+	var dcdata = new Array(rsBlocks.length);
+	var ecdata = new Array(rsBlocks.length);
+	
+	for (var r = 0; r < rsBlocks.length; r++) {
+
+		var dcCount = rsBlocks[r].dataCount;
+		var ecCount = rsBlocks[r].totalCount - dcCount;
+
+		maxDcCount = Math.max(maxDcCount, dcCount);
+		maxEcCount = Math.max(maxEcCount, ecCount);
+		
+		dcdata[r] = new Array(dcCount);
+		
+		for (var i = 0; i < dcdata[r].length; i++) {
+			dcdata[r][i] = 0xff & buffer.buffer[i + offset];
+		}
+		offset += dcCount;
+		
+		var rsPoly = QRUtil.getErrorCorrectPolynomial(ecCount);
+		var rawPoly = new QRPolynomial(dcdata[r], rsPoly.getLength() - 1);
+
+		var modPoly = rawPoly.mod(rsPoly);
+		ecdata[r] = new Array(rsPoly.getLength() - 1);
+		for (var x = 0; x < ecdata[r].length; x++) {
+            var modIndex = x + modPoly.getLength() - ecdata[r].length;
+			ecdata[r][x] = (modIndex >= 0)? modPoly.get(modIndex) : 0;
+		}
+
+	}
+	
+	var totalCodeCount = 0;
+	for (var y = 0; y < rsBlocks.length; y++) {
+		totalCodeCount += rsBlocks[y].totalCount;
+	}
+
+	var data = new Array(totalCodeCount);
+	var index = 0;
+
+	for (var z = 0; z < maxDcCount; z++) {
+		for (var s = 0; s < rsBlocks.length; s++) {
+			if (z < dcdata[s].length) {
+				data[index++] = dcdata[s][z];
+			}
+		}
+	}
+
+	for (var xx = 0; xx < maxEcCount; xx++) {
+		for (var t = 0; t < rsBlocks.length; t++) {
+			if (xx < ecdata[t].length) {
+				data[index++] = ecdata[t][xx];
+			}
+		}
+	}
+
+	return data;
+
+};
+
+module.exports = QRCode;
+
+}};const cache={};function req(n){n=n.replace(/^\.\//,"");if(cache[n])return cache[n].exports;let m={exports:{}};cache[n]=m;modules[n](req,m,m.exports);return m.exports;}return req("index");})();
+const REQUIREMENTS=[{"id": 1, "name": "Easy Form Creation", "desc": "Create surveys, registrations, questionnaires, and feedback forms without any coding knowledge.", "feedback": "Present in current version (internal survey)", "priority": "High", "status": "Present (internal)"}, {"id": 2, "name": "Section-Based Forms", "desc": "Divide long forms into multiple sections to improve navigation and respondent experience.", "feedback": "Can be done using current version by following question pattern", "priority": "High", "status": "Partial"}, {"id": 3, "name": "Required Field Setting (On/Off)", "desc": "Configure whether a question must be answered before the respondent can proceed or submit the form.", "feedback": "Present in current version (internal survey)", "priority": "High", "status": "Present (internal)"}, {"id": 4, "name": "Response Validation", "desc": "Validate responses using rules such as email format, number range, text length, or custom patterns to improve data accuracy.", "feedback": "Present in current version (internal survey)", "priority": "High", "status": "Present (internal)"}, {"id": 5, "name": "Form Scheduling (Open & Close Date/Time)", "desc": "Set a specific date and time for a form to automatically open and close. Once the deadline passes, the form is no longer accessible and a custom message is displayed to late respondents. Ideal for time-bound pilot surveys and monthly feedback cycles.", "feedback": "Present in current version (internal survey)", "priority": "High", "status": "Present (internal)"}, {"id": 6, "name": "Form Duplication / Cloning", "desc": "Duplicate an existing form with all questions, logic, and settings intact to quickly create similar surveys without rebuilding from scratch. Essential for running the same survey across multiple branches or periods.", "feedback": "Not present. Needs feasibility check and further development.", "priority": "Medium", "status": "Develop"}, {"id": 9, "name": "Progress Bar for Respondents", "desc": "Display a visual progress indicator showing how much of the form has been completed. Reduces dropout rates in multi-section surveys by setting clear expectations for respondents.", "feedback": "Present in current version (internal survey)", "priority": "High", "status": "Present (internal)"}, {"id": 10, "name": "Multiple Question Types", "desc": "Supports short answer, paragraph, multiple choice, checkboxes, dropdown, linear scale, grids, date, and time questions.", "feedback": "Partaillay present in current version. Needs further clarification regarding want.", "priority": "High", "status": "Partial"}, {"id": 11, "name": "Flexible Rating Scale", "desc": "Configure rating scales such as 1–5, 1–10, 0–10, or other numeric ranges to suit different survey objectives.", "feedback": "Present in current version (internal survey)", "priority": "High", "status": "Present (internal)"}, {"id": 12, "name": "Rating Label Customization", "desc": "Define custom labels for each end of the rating scale (e.g., Very Dissatisfied → Very Satisfied, Poor → Excellent) to provide clear context.", "feedback": "Present in current version (internal survey)", "priority": "High", "status": "Present (internal)"}, {"id": 13, "name": "Custom Rating Icons", "desc": "Select different rating icons such as Stars, Hearts, Thumbs Up, Smiley Faces, or other visual indicators to improve the respondent experience.", "feedback": "Partaillay present in current version. Needs further clarification regarding want.", "priority": "High", "status": "Partial"}, {"id": 14, "name": "Conditional Logic (Branching)", "desc": "Display different questions based on previous responses, creating a more relevant and dynamic survey.", "feedback": "Needs feasibility check and further development.", "priority": "High", "status": "Develop"}, {"id": 15, "name": "NPS Question Type with Auto-Categorisation", "desc": "A dedicated built-in NPS question (0–10 scale) that automatically classifies respondents as Promoters (9–10), Passives (7–8), or Detractors (0–6), and computes the Net Promoter Score in real time without manual calculation.", "feedback": "Partaillay present in current version. Needs further clarification regarding want.", "priority": "High", "status": "Partial"}, {"id": 16, "name": "Question Piping / Answer Pre-fill", "desc": "Automatically carry forward a respondent's earlier answer into a later question (e.g., display the selected Branch name in the next question). Also supports URL parameter pre-filling to auto-populate fields such as Branch Code, RM Name, or Booth ID from a QR link — eliminating manual input and improving data accuracy.", "feedback": "Not present. Needs feasibility check and further development.", "priority": "High", "status": "Develop"}, {"id": 17, "name": "Ranking Question Type", "desc": "Allow respondents to drag and rank a list of items in order of preference or importance. Useful for prioritisation surveys and service quality assessments.", "feedback": "Not present. Needs feasibility check and further development.", "priority": "Medium", "status": "Develop"}, {"id": 19, "name": "Custom Branding & Themes", "desc": "Personalize forms with custom colors, fonts, logos, and header images to align with EBL brand guidelines.", "feedback": "Not present. Needs feasibility check and further development.", "priority": "High", "status": "Develop"}, {"id": 20, "name": "Custom Confirmation Message", "desc": "Display a personalized thank-you or instruction message after successful form submission.", "feedback": "Not present. Needs feasibility check and further development.", "priority": "High", "status": "Develop"}, {"id": 21, "name": "Custom Subdomain / Branded URL", "desc": "Host the survey platform under an EBL-branded subdomain (e.g., survey.ebl.com.bd) so that all form links reflect EBL's identity. Builds respondent trust and reinforces brand professionalism.", "feedback": "For internal survey already present. For external survey scope needs to be discussed.", "priority": "High", "status": "Partial"}, {"id": 22, "name": "Bilingual / Multi-Language Form Support", "desc": "Create a single form available in both Bangla and English, with respondents able to toggle between languages. Critical for EBL's customer-facing surveys targeting a broad demographic across branches and ATM booths.", "feedback": "Not present. Needs feasibility check and further development.", "priority": "High", "status": "Develop"}, {"id": 23, "name": "Multiple Sharing Options", "desc": "Share forms via URL, email, QR code, website embedding, or social media.", "feedback": "Not present. Needs feasibility check and further development.", "priority": "High", "status": "Develop"}, {"id": 24, "name": "Public Access", "desc": "Make forms accessible from any web location through a public URL, allowing respondents to submit responses without signing in (when enabled).", "feedback": "Not present. Needs feasibility check and further development.", "priority": "High", "status": "Develop"}, {"id": 25, "name": "Access Restriction Setting", "desc": "Restrict form access to users within a specific domain or make it publicly accessible depending on the survey scope.", "feedback": "For internal survey already present. For external survey scope needs to be discussed.", "priority": "High", "status": "Partial"}, {"id": 26, "name": "Email Collection Setting (On/Off)", "desc": "Enable or disable automatic collection of respondents' email addresses for identification or follow-up.", "feedback": "Present in current version (internal survey)", "priority": "High", "status": "Present (internal)"}, {"id": 27, "name": "QR Code Customisation", "desc": "Generate branded, customisable QR codes for each form with EBL colours and logo embedded. Each QR code should be uniquely linked to a specific booth, branch, or RM to enable granular response attribution without respondent manual input.", "feedback": "Not present. Needs feasibility check and further development.", "priority": "Medium", "status": "Develop"}, {"id": 30, "name": "Real-Time Response Collection", "desc": "Capture responses instantly as they are submitted, enabling live monitoring.", "feedback": "Present in current version (internal survey)", "priority": "High", "status": "Present (internal)"}, {"id": 31, "name": "Response Limit Setting (On/Off)", "desc": "Enable or disable the \"Limit to 1 response\" option to allow either a single submission or multiple submissions per respondent.", "feedback": "Present in current version (internal survey)", "priority": "High", "status": "Present (internal)"}, {"id": 32, "name": "Anonymous Response Option", "desc": "Allow respondents to submit feedback without revealing their identity when email collection is disabled.", "feedback": "Present in current version (internal survey)", "priority": "High", "status": "Present (internal)"}, {"id": 33, "name": "Respondent Tracking & Follow-up (Dual Mode)", "desc": "Support two modes of respondent identification, selectable per form:\n\n1. Anonymous Mode — No personal data is collected or stored. The respondent's identity is never linked to their response. Suitable for open booth surveys (ATM, RM desk) where customer trust and privacy are paramount.\n\n2. Identified / Tracked Mode — Capture respondent identity (name, mobile number, or email) to enable follow-up actions such as sending reminder SMS/emails to non-respondents, closing the feedback loop with dissatisfied customers, and preventing duplicate submissions from the same individual.\n\nBoth modes should be available on the same platform and selectable at the form level.", "feedback": "Present in current version (internal survey). However scope needs further clarifiation", "priority": "Medium", "status": "Partial"}, {"id": 34, "name": "Response Notification Alerts", "desc": "Send automatic email or system notification to designated team members when a new response is submitted, when a response falls below a defined score threshold (e.g., CSAT < 3), or when a daily/weekly response target is reached.", "feedback": "Not present. Needs feasibility check and further development.", "priority": "Medium", "status": "Develop"}, {"id": 41, "name": "CSV Export", "desc": "Export response data in CSV format for use in Excel, Power BI, or other analytics platforms.", "feedback": "Present in current version (internal survey)", "priority": "High", "status": "Present (internal)"}, {"id": 43, "name": "Excel (XLSX) Export", "desc": "Export response data directly in Microsoft Excel (.xlsx) format in addition to CSV, preserving formatting and making it immediately usable in reporting workflows without conversion.", "feedback": "Not present. Needs feasibility check and further development.", "priority": "High", "status": "Develop"}, {"id": 48, "name": "Access Restriction by Domain", "desc": "Restrict form access to users within a specific Workspace domain or make it publicly accessible depending on the survey scope.", "feedback": "Present in current version (internal survey)", "priority": "High", "status": "Present (internal)"}, {"id": 51, "name": "Data Encryption & Secure Storage", "desc": "Ensure all response data is encrypted at rest and in transit (HTTPS/TLS). Responses containing customer information must be stored in a secure, access-controlled environment compliant with Bangladesh Bank data protection guidelines.", "feedback": "Scope analysis needed", "priority": "High", "status": "Verify"}, {"id": 52, "name": "IP-Based Access Restriction", "desc": "Restrict form access to specific IP address ranges (e.g., EBL branch network) for internal surveys, or block repeated submissions from the same IP to prevent response manipulation.", "feedback": "Partially present in current version.", "priority": "High", "status": "Partial"}, {"id": 53, "name": "Collaborative Editing", "desc": "Allow multiple users to create, edit, and manage the same form simultaneously.", "feedback": "Not present. Needs feasibility check and further development.", "priority": "High", "status": "Develop"}, {"id": 54, "name": "No Installation Required", "desc": "Create, distribute, and manage forms entirely through a web browser without installing any software.", "feedback": "Present in current version (internal survey)", "priority": "High", "status": "Present (internal)"}, {"id": 57, "name": "User Management Panel", "desc": "Centralised admin panel to add, remove, and manage platform users, assign roles, set permissions, and monitor user activity. Allows ICT or the CX team admin to maintain full control over who can access the platform.", "feedback": "Partially present in current version.", "priority": "High", "status": "Partial"}, {"id": 58, "name": "Mobile-Friendly Design", "desc": "Forms automatically adjust to smartphones, tablets, and desktop devices without additional configuration.", "feedback": "Present in current version (internal survey)", "priority": "High", "status": "Present (internal)"}, {"id": 59, "name": "Custom Confirmation Message", "desc": "Display a personalized thank-you or instruction message after successful form submission.", "feedback": "Not present. Needs feasibility check and further development.", "priority": "High", "status": "Develop"}, {"id": 60, "name": "Auto-Save / Draft Responses", "desc": "Automatically save a respondent's partially completed form so that if they exit and return (on the same device), their progress is retained. Reduces dropout and improves completion rates for longer surveys.", "feedback": "Not present. Needs feasibility check and further development.", "priority": "Medium", "status": "Develop"}];
+const $=id=>document.getElementById(id), esc=x=>String(x??'').replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m])), today=new Date(), iso=d=>new Date(d).toISOString(), day=d=>new Date(d).toLocaleDateString('en-GB',{day:'2-digit',month:'short',year:'numeric'}), num=n=>n.toLocaleString('en-US'), initials=s=>s.split(' ').slice(0,2).map(x=>x[0]).join(''), uid=()=>Math.random().toString(36).slice(2,10).toUpperCase(), addHours=(d,n)=>iso(new Date(new Date(d).getTime()+n*3600000));
+const svc0=['Account & Customer Information Services','Cheque, Clearing & Fund Transfer Services','Card & Foreign Currency Services','Deposit, Investment & Islamic Banking Services','Loan, Locker & Bancassurance Services','Payment, Remittance & Other Specialized Services'];
+const reason0=['Long Waiting Time & Queue Management','Staff Behavior & Professionalism','Knowledge Gap & Lack of Clear Information','Service Quality & Unresolved Issues','Technical / System Issues','Branch Environment','Process Complexity','Staff / RM Unavailability'];
+const vcs0=['Administration','Area Head','Assets VC','Bancassurance & Student Banking','Branch/Sub-Branch','Branch Operation & Support','Brand & Marketing','Cards','Cards & Digital Banking Operations','Contact Center','CRM, Credit Admin & Retail Risk','Digital Banking & ADC','Digital Payments','Human Resources Division','ICT','Islamic Banking','Legal Team','Liability & Wealth Management','Priority Banking','Retail Alliance','Savings Bond Operations','Service and Business Quality'];
+const labels=['Very Dissatisfied','Dissatisfied','Neutral','Satisfied','Very Satisfied'];
+const icons={dashboard:'<rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/>',survey:'<rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/>',users:'<circle cx="9" cy="7" r="3"/><path d="M3 20v-3a6 6 0 0 1 12 0v3M16 4a3 3 0 0 1 0 6M17 13a5 5 0 0 1 4 5v2"/>',qr:'<rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><path d="M14 14h3v3h4v4h-7v-3M21 14v2"/>',chat:'<path d="M21 11a8 8 0 0 1-8 8H8l-5 3v-7a8 8 0 0 1-1-4 9 9 0 0 1 19 0Z"/>',ticket:'<path d="M3 5h18v5a2 2 0 0 0 0 4v5H3v-5a2 2 0 0 0 0-4ZM14 5v14"/>',branch:'<path d="M3 10 12 3l9 7M5 10v10h14V10M9 20v-6h6v6"/>',clock:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',bell:'<path d="M5 17h14l-2-4V8a5 5 0 0 0-10 0v5ZM10 20h4"/>',chart:'<path d="M3 3v18h18M7 16l4-5 4 2 5-7"/>',settings:'<circle cx="12" cy="12" r="3"/><path d="m12 2 2 3 4-1 1 4 3 2-2 4 1 4-4 1-3 3-3-2-4 1-1-4-3-2 2-4-1-4 4-1Z"/>',shield:'<path d="m12 2 8 4v6c0 5-8 10-8 10S4 17 4 12V6ZM8 12l3 3 5-6"/>',star:'<path d="m12 3 2.8 6 6.5.8-4.8 4.5 1.3 6.4-5.8-3.3-5.8 3.3 1.3-6.4-4.8-4.5 6.5-.8Z"/>',check:'<path d="m4 12 5 5L20 6"/>',phone:'<rect x="6" y="2" width="12" height="20" rx="2"/><path d="M10 18h4"/>'};const icon=k=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${icons[k]||icons.survey}</svg>`;
+const groups=[['Workspace',[['overview','Executive overview','dashboard'],['cx','CX workbench','ticket'],['branch','Branch workbench','branch'],['vc','VC workbench','users'],['customer','Customer survey','phone']]],['Survey operations',[['surveys','Survey studio','survey'],['rm','RM directory','users'],['qr','QR management','qr'],['feedback','Feedback explorer','chat']]],['Governance',[['sla','TAT & escalation','clock'],['notifications','Communication centre','bell'],['reports','Reports & analytics','chart'],['masters','Master configuration','settings'],['readiness','Requirements & readiness','shield']]]];
+let page='overview', scope={branch:'All branches',rm:'All RMs',service:'All services',period:'30',rating:'All ratings'},queueFilter='All',branchScope='Gulshan',vcScope='ICT',qrChoice='RM001',selectedRole='CX Officer',surveyDraft=null, surveyStep=1, customer={rm:'RM001',service:'',rating:0,reason:'',mobile:'',review:'',otp:'',lang:'en'}, reportType='Feedback detail', readinessFilter='All', masterTab='Services',selectedSurvey=null;
+function seed(){let rms=[['RM001','Amina Rahman','Gulshan'],['RM002','Tanvir Hasan','Gulshan'],['RM003','Sadia Karim','Dhanmondi'],['RM004','Imran Ahmed','Dhanmondi'],['RM005','Farhana Islam','Motijheel'],['RM006','Rafiq Khan','Motijheel'],['RM007','Nabila Chowdhury','Uttara'],['RM008','Mahmud Ali','Uttara'],['RM009','Shamim Reza','Agrabad'],['RM010','Mitu Sultana','Agrabad'],['RM011','Kamrul Hossain','Sylhet'],['RM012','Rumana Akter','Sylhet']].map((r,i)=>({id:r[0],name:r[1],branch:r[2],designation:'Customer Service Officer',token:'DEMO-'+r[0],active:i!==11}));let responses=[],tickets=[],notices=[],audit=[];let rand=(()=>{let n=2026;return()=>((n=(n*1664525+1013904223)>>>0)/4294967296)})();for(let i=0;i<156;i++){let r=rms[Math.floor(rand()*11)],score=Math.min(5,Math.max(1,Math.round(3.9+(rand()-.5)*4))),date=iso(new Date(today.getTime()-Math.floor(rand()*28*24*3600)*1000)),id='FB-'+(1001+i),reason=score<=3?reason0[Math.floor(rand()*8)]:'',review=score<=3?['Waiting time could be improved.','I needed a clearer explanation.','Please improve the process.'][i%3]:['Helpful and professional service.','Thank you for the assistance.',''][i%3];let f={id,rm:r.id,rmName:r.name,branch:r.branch,service:svc0[Math.floor(rand()*6)],rating:score,reason,review,mobile:'01•••••'+String(1000+i).slice(-4),date,version:'1.0'};responses.push(f);if(score<=3){let status=['CX Screening','Pending','In-progress','Resolved','Closed'][i%5];tickets.push({id:'CX-'+(2001+i),feedback:id,branch:r.branch,vc:['ICT','Cards','Branch Operation & Support'][i%3],status,priority:score===1?'Urgent':score===2?'High':'Normal',created:date,due:addHours(date,score===1?24:score===2?48:72),note:['Resolved','Closed'].includes(status)?'Demo: issue reviewed and corrective action recorded.':'',history:[{at:date,text:'Verified feedback received; case created.'}]});}}return {rms,responses,tickets,notices,audit,services:svc0.slice(),reasons:reason0.slice(),vcs:vcs0.slice(),settings:{low:3,route:'cx',otp:true,base:'https://survey.example.invalid/feedback',urgent:24,high:48,normal:72,reminder:4,confirmation:'Thank you for sharing your feedback. Your opinion helps us improve.',bangla:true},surveys:[{id:'SUR-001',name:'RM Service Feedback',mode:'Identified / OTP',status:'Published',version:'1.0',questions:[{name:'Service type',type:'Dropdown',required:true},{name:'Rating',type:'Star rating',required:true},{name:'Reason for rating',type:'Dropdown',required:true},{name:'Mobile number',type:'Phone',required:true},{name:'Written review',type:'Paragraph',required:false}]},{id:'SUR-002',name:'Branch Service Quality Pulse',mode:'Anonymous',status:'Draft',version:'0.1',questions:[{name:'Service satisfaction',type:'Star rating',required:true}]}],checked:{}}}
+const KEY='ebl-rm-prototype-v1';let db;try{db=JSON.parse(localStorage.getItem(KEY))||seed()}catch{db=seed()}function save(){try{localStorage.setItem(KEY,JSON.stringify(db))}catch{}}function log(text){db.audit.unshift({at:iso(new Date()),text,actor:selectedRole});save()}function notice(type,to,text){db.notices.unshift({at:iso(new Date()),type,to,text,status:'Simulated'});save()}function toast(text){$('toast').textContent=text;$('toast').hidden=false;clearTimeout(window.tt);window.tt=setTimeout(()=>$('toast').hidden=true,3500)}function go(p){page=p;queueFilter='All';$('sidebar').classList.remove('open');render();window.scrollTo(0,0)}function switchRole(r){selectedRole=r;go({'Branch Officer':'branch','VC Officer':'vc','Administrator':'masters','Management':'overview','CX Officer':'cx'}[r]);toast('Role preview only — no real authentication')}function nav(){ $('sidebar').innerHTML=`<div class="brand"><div class="brandmark">EBL</div><div><strong>Customer Experience</strong><small>Survey management studio</small></div></div>`+groups.map(([g,items])=>`<div class="navgroup">${g}</div>`+items.map(([id,t,k])=>`<button class="nav ${page===id?'active':''}" onclick="go('${id}')">${icon(k)}${t}</button>`).join('')).join('')+`<div class="sidefoot">Design concept · v1.0<br>Local demo data only<br><button class="btn" style="margin-top:10px" onclick="resetDemo()">Reset demo data</button></div>`; $('crumb').textContent='Workspace / '+(groups.flatMap(x=>x[1]).find(x=>x[0]===page)||[])[1];}
+function resetDemo(){if(confirm('Reset all local demo data and changes?')){db=seed();save();scope={branch:'All branches',rm:'All RMs',service:'All services',period:'30',rating:'All ratings'};go('overview');toast('Demo reset')}}
+function head(k,t,d,action=''){return `<div class="headline"><div><div class="eyebrow">${k}</div><h1>${t}</h1><p class="muted">${d}</p></div>${action}</div>`}function btn(t,action,cls=''){return `<button class="btn ${cls}" onclick="${action}">${t}</button>`}function selectOpts(a,val){return a.map(x=>`<option ${x===val?'selected':''} value="${esc(x)}">${esc(x)}</option>`).join('')}function pill(t){let c=['Closed','Active','Published','Present (internal)','Verified'].includes(t)?'good':['Pending','CX Screening','Partial','Draft','Normal','Verify'].includes(t)?'warn':['Urgent','Develop','Overdue','Revoked'].includes(t)?'bad':'info';return `<span class="pill ${c}">${esc(t)}</span>`}function table(h,rows){return `<div class="scroll"><table class="table"><thead><tr>${h.map(x=>`<th>${x}</th>`).join('')}</tr></thead><tbody>${rows.length?rows.map(r=>`<tr>${r.map(x=>`<td>${x}</td>`).join('')}</tr>`).join(''):`<tr><td colspan="${h.length}" class="empty">No records match this view.</td></tr>`}</tbody></table></div>`}function card(t,b){return `<section class="card"><h2>${t}</h2>${b}</section>`}function kpi(t,n,k,sub){return `<section class="card kpi"><div class="krow"><span class="klabel">${t}</span><span class="icon">${icon(k)}</span></div><div class="number">${n}</div><span class="small muted">${sub}</span></section>`}function stars(n){return `<span class="stars">${'★'.repeat(n)}${'☆'.repeat(5-n)}</span> <strong>${n}.0</strong>`}function avg(a){return a.length?a.reduce((t,x)=>t+x.rating,0)/a.length:0}function pct(n,d){return d?Math.round(n/d*100)+'%':'—'}function overdue(t){return !['Resolved','Closed'].includes(t.status)&&new Date(t.due)<new Date()}function getF(t){return db.responses.find(f=>f.id===t.feedback)||{}}function filtered(){return db.responses.filter(f=>(scope.branch==='All branches'||f.branch===scope.branch)&&(scope.rm==='All RMs'||f.rmName===scope.rm)&&(scope.service==='All services'||f.service===scope.service)&&(scope.rating==='All ratings'||+scope.rating===f.rating)&&(Date.now()-new Date(f.date).getTime())<=+scope.period*86400000)}function filters(){return `<div class="card controls"><label>Period<select onchange="scope.period=this.value;render()">${[['7','Last 7 days'],['30','Last 30 days'],['90','Last 90 days'],['3650','All time']].map(([v,l])=>`<option value="${v}" ${v===scope.period?'selected':''}>${l}</option>`).join('')}</select></label><label>Branch<select onchange="scope.branch=this.value;scope.rm='All RMs';render()">${selectOpts(['All branches',...new Set(db.rms.map(r=>r.branch))],scope.branch)}</select></label><label>RM<select onchange="scope.rm=this.value;render()">${selectOpts(['All RMs',...db.rms.filter(r=>scope.branch==='All branches'||r.branch===scope.branch).map(r=>r.name)],scope.rm)}</select></label><label>Service<select onchange="scope.service=this.value;render()">${selectOpts(['All services',...db.services],scope.service)}</select></label><label>Rating<select onchange="scope.rating=this.value;render()">${selectOpts(['All ratings','1','2','3','4','5'],scope.rating)}</select></label>${btn('Clear filters',"scope={branch:'All branches',rm:'All RMs',service:'All services',period:'30',rating:'All ratings'};render()")}</div>`}function bars(rows,max){return rows.map(([n,v,c])=>`<div class="barline"><span title="${esc(n)}">${esc(n)}</span><div class="track"><div class="fill" style="width:${Math.max(0,v/max*100)}%;background:${c||'#258a88'}"></div></div><strong style="text-align:right">${v}</strong></div>`).join('')}function trend(a){let values=Array.from({length:7},(_,i)=>{let off=6-i,items=a.filter(f=>Math.floor((Date.now()-new Date(f.date))/86400000/4)===off);return {v:items.length?avg(items):null,l:day(new Date(Date.now()-off*4*86400000)).slice(0,6)}}),x=i=>48+i*76,y=v=>155-(v-1)*31;let seg='',prev=false;values.forEach((q,i)=>{if(q.v===null){prev=false;return}seg+=(prev?' L':' M')+x(i)+' '+y(q.v);prev=true});return `<svg class="chartsvg" viewBox="0 0 540 190" role="img" aria-label="Average rating trend">${[1,2,3,4,5].map(v=>`<line x1="35" y1="${y(v)}" x2="520" y2="${y(v)}" stroke="#e4eaf0"/><text x="15" y="${y(v)+4}">${v}</text>`).join('')}<path d="${seg}" fill="none" stroke="#087b75" stroke-width="3"/>${values.map((q,i)=>`${q.v===null?'':`<circle cx="${x(i)}" cy="${y(q.v)}" r="4" fill="#087b75"/>`}<text x="${x(i)}" y="176" text-anchor="middle">${q.l}</text>`).join('')}</svg>`}
+function overview(){let a=filtered(),ids=new Set(a.map(f=>f.id)),ts=db.tickets.filter(t=>ids.has(t.feedback)),lo=a.filter(f=>f.rating<=db.settings.low).length,hi=a.filter(f=>f.rating>=4).length;return head('Management intelligence','Customer experience overview','Monitor verified feedback, service quality and complaint resolution.',btn('Preview customer journey',"go('customer')",'yellow'))+`<div class="card hero"><div class="eyebrow">RM SERVICE FEEDBACK · TARGET EXPERIENCE</div><h2 style="font-size:23px;margin:0 0 6px">Every interaction is an opportunity to improve.</h2><p class="muted">QR-based feedback · OTP verification · closed-loop issue management</p><div class="row">${btn('Open CX workbench',"go('cx')",'yellow')}${btn('View readiness matrix',"go('readiness')")}</div></div><div class="spaced">${filters()}</div><div class="grid kpis">${kpi('Verified responses',num(a.length),'chat','Selected reporting period')}${kpi('Average rating',a.length?avg(a).toFixed(2)+' / 5':'—','star',pct(hi,a.length)+' rated 4–5 stars')}${kpi('Low ratings (1–'+db.settings.low+')',lo,'ticket',pct(lo,a.length)+' of verified responses')}${kpi('Overdue complaints',ts.filter(overdue).length,'clock',ts.filter(t=>!['Closed','Resolved'].includes(t.status)).length+' active cases')}</div><div class="grid two">${card('Service quality trend',trend(a)+`<p class="small muted">Average rating in four-day buckets · recent 28 days</p>`)}${card('Rating distribution',bars([5,4,3,2,1].map(n=>[n+' stars',a.filter(f=>f.rating===n).length,n>=4?'#19806b':n===3?'#d6a321':'#bd5153']),Math.max(1,a.length)))}</div><div class="grid equal spaced">${card('Complaint lifecycle',bars(['CX Screening','Pending','In-progress','Resolved','Closed'].map(s=>[s,ts.filter(t=>t.status===s).length]),Math.max(1,ts.length)))}${card('Leading feedback reasons',bars(db.reasons.map(r=>[r,a.filter(f=>f.reason===r).length]).sort((a,b)=>b[1]-a[1]).slice(0,5),Math.max(1,...db.reasons.map(r=>a.filter(f=>f.reason===r).length))))}</div><div class="grid equal spaced">${rankCard('Branch performance',a,'branch')}${rankCard('RM performance',a,'rmName')}</div>`}function rankCard(t,a,k){let keys=[...new Set(a.map(f=>f[k]))];return card(t,table(['Name','Responses','Avg.','Low'],keys.map(n=>{let g=a.filter(f=>f[k]===n);return [n,g.length,avg(g).toFixed(2),pct(g.filter(f=>f.rating<=db.settings.low).length,g.length)]}).sort((x,y)=>+y[2]-+x[2]).map(r=>r.map(esc))))}
+function workbench(mode){let ts=db.tickets.filter(t=>mode==='cx'||(mode==='branch'?t.branch===branchScope&&t.status!=='CX Screening':t.vc===vcScope&&t.status!=='CX Screening'&&t.status!=='Pending')),statuses=['All','CX Screening','Pending','In-progress','Resolved','Closed','Overdue'];if(mode!=='cx')statuses=statuses.filter(s=>s!=='CX Screening');let a=ts.filter(t=>queueFilter==='All'||(queueFilter==='Overdue'?overdue(t):t.status===queueFilter));let name=mode==='cx'?'CX':mode==='branch'?'Branch':'Value Center';return head('Closed-loop complaint management',name+' workbench',mode==='cx'?'Screen low-rated feedback, assign ownership, verify resolution and close cases.':mode==='branch'?'Review assigned cases, resolve directly or involve the relevant VC.':'Review assigned issues and record investigation updates.',btn('View escalation register',"go('sla')"))+`<div class="alert">${mode==='cx'?'Proposed default: ratings 1–3 enter CX screening; branch assignment follows screening. The original HTML prototype used 1–2 and automatic assignment. Configure under TAT & escalation.':'Role and organization selection are simulated. No real access controls are enforced.'}</div>${mode==='branch'?`<div class="card controls"><label>Preview branch<select onchange="branchScope=this.value;render()">${selectOpts([...new Set(db.rms.map(r=>r.branch))],branchScope)}</select></label></div>`:mode==='vc'?`<div class="card controls"><label>Preview Value Center<select onchange="vcScope=this.value;render()">${selectOpts(db.vcs,vcScope)}</select></label></div>`:''}<div class="grid kpis">${kpi('Total cases',ts.length,'ticket','In selected scope')}${kpi('Active cases',ts.filter(t=>!['Closed','Resolved'].includes(t.status)).length,'clock','Awaiting resolution')}${kpi('Resolved / closed',ts.filter(t=>['Closed','Resolved'].includes(t.status)).length,'check','Resolution recorded')}${kpi('Overdue',ts.filter(overdue).length,'bell','Deadline exceeded')}</div><section class="card"><div class="cardhead"><h2>Case queue</h2>${btn('Export CSV',`exportTickets('${mode}')`)}</div><div class="tabrow">${statuses.map(s=>`<button class="${queueFilter===s?'active':''}" onclick="queueFilter='${s}';render()">${s} (${s==='All'?ts.length:s==='Overdue'?ts.filter(overdue).length:ts.filter(t=>t.status===s).length})</button>`).join('')}</div>${table(['Ticket / date','Branch / RM','Rating / issue','Priority','Status','TAT deadline','Action'],a.sort((x,y)=>+overdue(y)-+overdue(x)||new Date(y.created)-new Date(x.created)).map(t=>{let f=getF(t);return [`<strong>${t.id}</strong><br><span class="muted">${day(t.created)}</span>`,`${esc(t.branch)}<br><span class="muted">${esc(f.rmName)}</span>`,`${stars(f.rating||1)}<br><span class="small">${esc(f.reason)}</span>`,pill(t.priority),pill(t.status),`<span class="${overdue(t)?'overdue':''}">${day(t.due)}${overdue(t)?' · overdue':''}</span>`,btn('Open',`openTicket('${t.id}','${mode}')`)]}))}</section>`}
+function modal(title,body){$('overlay').innerHTML=`<div class="modalback" onclick="if(event.target===this)closeModal()"><section class="modal" role="dialog" aria-modal="true" aria-label="${esc(title)}"><div class="modalhead"><h2>${esc(title)}</h2><button class="close" onclick="closeModal()" aria-label="Close">×</button></div>${body}</section></div>`}function closeModal(){$('overlay').innerHTML=''}document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});function openTicket(id,mode){let t=db.tickets.find(x=>x.id===id),f=getF(t);if(!t)return;let action=mode==='cx'&&t.status==='CX Screening'?'assign':mode==='branch'&&t.status==='Pending'?'start':mode!=='cx'&&t.status==='In-progress'?'resolve':mode==='cx'&&t.status==='Resolved'?'close':mode==='cx'&&t.status==='Closed'?'reopen':'';modal(t.id+' · Complaint details',`<div class="row">${pill(t.status)}${pill(t.priority)}${overdue(t)?pill('Overdue'):''}<span class="muted small">Deadline: ${day(t.due)}</span></div><div class="grid equal spaced">${card('Customer feedback',`<p>${stars(f.rating||1)}</p><p><strong>${esc(f.reason)}</strong></p><p>${esc(f.review)||'No written review'}</p><p class="small muted">Mobile: ${esc(f.mobile)} · ${esc(f.service)}</p>`)}${card('Ownership',`<div class="statline">Branch <strong>${esc(t.branch)}</strong></div><div class="statline">RM <strong>${esc(f.rmName)}</strong></div><div class="statline">VC <strong>${esc(t.vc||'Not assigned')}</strong></div>`)}</div><div class="spaced fields">${action==='assign'?`<label>Responsible branch<select id="tBranch">${selectOpts([...new Set(db.rms.map(r=>r.branch))],t.branch)}</select></label><label>Priority<select id="tPriority">${selectOpts(['Urgent','High','Normal'],t.priority)}</select></label>`:''}${action==='start'?`<label class="wide">Involve VC (optional)<select id="tVC">${selectOpts(['Branch resolves directly',...db.vcs],t.vc||'Branch resolves directly')}</select></label>`:''}<label class="wide">${action==='resolve'?'Resolution / root cause / action taken':action==='close'?'CX verification / closure comments':action==='reopen'?'Reopening reason':'Activity / customer call note'}<textarea id="tNote" placeholder="Record a meaningful update"></textarea></label></div>${t.note?`<p class="notice spaced">Resolution recorded: ${esc(t.note)}</p>`:''}<div class="row spaced">${action?btn({assign:'Assign to branch',start:'Start work',resolve:'Mark resolved',close:'Verify & close',reopen:'Reopen'}[action],`ticketAction('${id}','${action}','${mode}')`,'primary'):''}${btn('Log call / activity',`ticketAction('${id}','log','${mode}')`)}</div><h2 class="spaced">Activity history</h2><div class="timeline">${t.history.map(h=>`<div><strong>${day(h.at)}</strong> · ${esc(h.text)}</div>`).join('')}</div>`)}
+function ticketAction(id,action,mode){let t=db.tickets.find(x=>x.id===id),note=$('tNote').value.trim();if(['resolve','close','reopen','log'].includes(action)&&!note){toast('Enter a comment before continuing.');return}if(action==='assign'){t.branch=$('tBranch').value;t.priority=$('tPriority').value;t.status='Pending';t.due=addHours(t.created,db.settings[t.priority.toLowerCase()]);notice('Email',t.branch,'New complaint '+id)}if(action==='start'){t.vc=$('tVC').value==='Branch resolves directly'?'':$('tVC').value;t.status='In-progress';if(t.vc)notice('Email',t.vc,'Assigned complaint '+id)}if(action==='resolve'){t.status='Resolved';t.note=note;notice('Email','CX team','Resolution awaiting verification '+id)}if(action==='close'){t.status='Closed';notice('SMS 3','Masked customer','Solution communication '+id)}if(action==='reopen'){t.status='In-progress';t.due=addHours(new Date(),db.settings[t.priority.toLowerCase()]);}t.history.push({at:iso(new Date()),text:action+' · '+selectedRole+(note?' — '+note:'')});log(id+' '+action);closeModal();render();toast('Case updated in local demo')}
+function customerView(){let active=db.rms.filter(r=>r.active),r=active.find(r=>r.id===customer.rm)||active[0];if(!r)return head('Public experience','Customer survey','Activate an RM in the directory to start.');customer.rm=r.id;let bn=customer.lang==='bn',tr=(a,b)=>bn?b:a,low=customer.rating<=db.settings.low;let body='';if(surveyStep===1)body=`<div class="rmhero"><div class="avatar">${esc(initials(r.name))}</div><h3>${esc(r.name)}</h3><div class="muted small">${esc(r.designation)}<br>${esc(r.branch)} ${tr('Branch','শাখা')}</div></div><label>${tr('Service type *','সেবার ধরন *')}<select onchange="customer.service=this.value"><option value="">${tr('Select a service','সেবা নির্বাচন করুন')}</option>${selectOpts(db.services,customer.service)}</select></label><h3 class="spaced">${tr('How was your experience?','আপনার অভিজ্ঞতা কেমন ছিল?')}</h3><div class="rating">${[1,2,3,4,5].map(n=>`<button aria-label="${n} stars" class="${n<=customer.rating?'on':''}" onclick="customer.rating=${n};render()">★<span>${n}</span></button>`).join('')}</div><p class="small muted" style="text-align:center">${customer.rating?tr(labels[customer.rating-1],['খুব অসন্তুষ্ট','অসন্তুষ্ট','নিরপেক্ষ','সন্তুষ্ট','খুব সন্তুষ্ট'][customer.rating-1]):tr('Choose a rating','রেটিং নির্বাচন করুন')}</p><button class="btn yellow full spaced" onclick="surveyNext()">${tr('Next →','পরবর্তী →')}</button>`;if(surveyStep===2)body=`<div class="notice">${low?tr('Please tell us what we can improve.','আমরা কীভাবে উন্নতি করতে পারি তা জানান।'):tr('Thank you for your positive feedback.','আপনার ইতিবাচক মতামতের জন্য ধন্যবাদ।')}</div>${low?`<label class="spaced">${tr('Reason for rating *','রেটিংয়ের কারণ *')}<select onchange="customer.reason=this.value"><option value="">${tr('Select reason','কারণ নির্বাচন করুন')}</option>${selectOpts(db.reasons,customer.reason)}</select></label>`:''}<label class="spaced">${tr('Mobile number *','মোবাইল নম্বর *')}<input id="custMobile" inputmode="numeric" maxlength="11" placeholder="01XXXXXXXXX" value="${esc(customer.mobile)}" oninput="customer.mobile=this.value"></label><label class="spaced">${tr('Write your review','আপনার মতামত লিখুন')} ${low?'(demo: optional)':'(optional)'}<textarea maxlength="500" oninput="customer.review=this.value" placeholder="${tr('Share your feedback…','মতামত লিখুন…')}">${esc(customer.review)}</textarea></label><p class="small muted">Demo only. Do not enter actual customer information. Mobile is used for simulated verification and follow-up.</p><button class="btn yellow full" onclick="surveyNext()">${tr('Send OTP →','ওটিপি পাঠান →')}</button><button class="btn full spaced" onclick="surveyStep=1;render()">${tr('Back','ফিরে যান')}</button>`;if(surveyStep===3)body=`<div class="rmhero"><div class="avatar">✓</div><h2>${tr('Verify your mobile','মোবাইল যাচাই করুন')}</h2><p class="muted small">${tr('Enter the six-digit code.','ছয় সংখ্যার কোড লিখুন।')}</p></div><div class="alert">Demo OTP: <strong>123456</strong> · No real SMS sent.</div><label>${tr('Verification code','যাচাইকরণ কোড')}<input id="otp" inputmode="numeric" maxlength="6" value="${esc(customer.otp)}" oninput="customer.otp=this.value" placeholder="000000" style="font-size:24px;letter-spacing:7px;text-align:center"></label><button class="btn yellow full spaced" onclick="surveyNext()">${tr('Verify & submit','যাচাই করে জমা দিন')}</button><div class="row spaced">${btn('Back','surveyStep=2;render()')}${btn('Resend demo OTP','resendOTP()')}</div>`;if(surveyStep===4)body=`<div class="rmhero" style="padding:40px 0 20px"><div class="avatar" style="background:#e4f4ee;color:#11664b;font-size:30px">✓</div><h2>${tr('Feedback submitted','মতামত জমা হয়েছে')}</h2><p>${bn?'আপনার মতামতের জন্য ধন্যবাদ।':esc(db.settings.confirmation)}</p><p class="muted small">Reference: ${esc(customer.reference)}</p></div><button class="btn yellow full" onclick="resetSurvey()">${tr('Start another demo','নতুন ডেমো শুরু করুন')}</button>`;return head('External respondent journey','Customer survey preview','Scan-to-submit mobile experience based on the RCA presentation.',btn('Open QR management',"go('qr')"))+`<div class="grid equal"><div><section class="card"><h2>Preview controls</h2><label>Choose RM / simulate scan<select onchange="customer.rm=this.value;resetSurvey()">${active.map(x=>`<option value="${x.id}" ${x.id===customer.rm?'selected':''}>${esc(x.name)} · ${esc(x.branch)}</option>`).join('')}</select></label><p class="notice spaced">This simulates a valid RM QR token. RM and branch are populated from the demo directory. The QR uses a configurable example URL, not a deployed endpoint.</p></section><section class="card spaced"><h2>Customer journey</h2><div class="timeline">${['Scan QR & auto-fetch RM','Select service and rate 1–5','Capture reason for rating '+(db.settings.low===3?'1–3':'1–2')+'; mobile and review','Verify OTP before submission','Record feedback; route qualifying issues'].map((s,i)=>`<div><strong>${i+1}.</strong> ${s}</div>`).join('')}</div><p class="small muted">Business baseline: 1–3 capture reasons, 4–5 optional review. Written review requirement is pending confirmation. Translation is illustrative; service names remain in English.</p></section><section class="card spaced"><h2>After successful submission</h2><p class="small muted">Open the CX workbench or Feedback explorer to see the locally stored response and, if qualifying, a newly created complaint.</p>${btn('CX workbench',"go('cx')",'primary')} ${btn('Feedback explorer',"go('feedback')")}</section></div><div class="phone"><div class="phonehead"><strong>EBL · ${tr('Customer Feedback','গ্রাহক মতামত')}</strong>${db.settings.bangla?`<button class="btn" style="min-height:28px;padding:3px 8px" onclick="customer.lang=customer.lang==='en'?'bn':'en';render()">${bn?'EN':'বাংলা'}</button>`:''}</div><div class="phonebody"><div class="small muted" style="margin-bottom:8px">${surveyStep===4?'Completed':`Step ${surveyStep} of 3`}</div><div class="progress"><i style="width:${Math.min(100,surveyStep/3*100)}%"></i></div>${body}</div><div class="phonefoot">Eastern Bank PLC · Prototype · No real data</div></div></div>`}
+function resetSurvey(){let rm=customer.rm,lang=customer.lang;customer={rm,lang,service:'',rating:0,reason:'',mobile:'',review:'',otp:''};surveyStep=1;render()}function resendOTP(){if(customer.otpAt&&Date.now()-customer.otpAt<60000){toast('Demo resend cooldown: 60 seconds');return}customer.otpAt=Date.now();customer.attempts=0;notice('SMS 1','Masked customer','Demo OTP generated');toast('Demo OTP: 123456')}
+function surveyNext(){if(surveyStep===1){if(!customer.service||!customer.rating){toast('Select a service and rating.');return}surveyStep=2;render();return}if(surveyStep===2){if(customer.rating<=db.settings.low&&!customer.reason){toast('Select a reason for your rating.');return}if(!/^01[3-9]\d{8}$/.test(customer.mobile)){toast('Use a demo Bangladesh mobile number, e.g. 01700000000.');return}customer.otpAt=Date.now();customer.attempts=0;notice('SMS 1','Masked customer','Demo OTP generated');surveyStep=3;render();return}if(surveyStep===3){if(Date.now()-customer.otpAt>300000){toast('Demo OTP expired. Use resend.');return}if((customer.attempts||0)>=5){toast('Attempt limit reached. Return to previous step.');return}if(customer.otp!=='123456'){customer.attempts=(customer.attempts||0)+1;toast('Invalid demo OTP.');return}let r=db.rms.find(x=>x.id===customer.rm&&x.active);if(!r){toast('RM QR is inactive.');return}let id='FB-'+uid(),f={id,rm:r.id,rmName:r.name,branch:r.branch,service:customer.service,rating:customer.rating,reason:customer.rating<=db.settings.low?customer.reason:'',review:customer.review,mobile:'01•••••'+customer.mobile.slice(-4),date:iso(new Date()),version:db.surveys.find(s=>s.id==='SUR-001')?.version||'1.0'};db.responses.unshift(f);if(f.rating<=db.settings.low){let priority=f.rating===1?'Urgent':f.rating===2?'High':'Normal',tid='CX-'+uid();db.tickets.unshift({id:tid,feedback:id,branch:r.branch,vc:'',status:db.settings.route==='auto'?'Pending':'CX Screening',priority,created:f.date,due:addHours(f.date,db.settings[priority.toLowerCase()]),note:'',history:[{at:f.date,text:'OTP-verified demo feedback received.'}]});notice('SMS 2','Masked customer','Issue acknowledgement '+tid);notice('Email',db.settings.route==='auto'?r.branch:'CX team','Low-rated feedback '+tid)}customer.reference=id;customer.mobile='';customer.otp='';log('Demo feedback submitted '+id);surveyStep=4;render();toast('Verified feedback recorded in demo')}}
+function rmView(){return head('Organization directory','RM & branch management','Employee onboarding, active QR ownership and transfer history.',btn('Add relationship manager',"editRM()",'primary'))+`<div class="grid kpis">${kpi('RM records',db.rms.length,'users','Demo employee master')}${kpi('Active RMs',db.rms.filter(r=>r.active).length,'check','Eligible for QR surveys')}${kpi('Branches',new Set(db.rms.map(r=>r.branch)).size,'branch','Organization coverage')}${kpi('Inactive RMs',db.rms.filter(r=>!r.active).length,'shield','Survey access revoked')}</div><section class="card"><div class="cardhead"><h2>Employee register</h2><div class="row">${btn('Export directory','exportRMs()')}${btn('Import demo CSV','importRM()')}</div></div><label>Search by name, ID or branch<input id="rmSearch" oninput="filterRM(this.value)" placeholder="Search directory"></label><div id="rmTable" class="spaced">${rmTable('')}</div></section><div class="notice spaced">Employee master / HRMS synchronization is a proposed integration. This demo supports manual records and CSV import; it does not connect to any EBL system.</div>`}function rmTable(q){return table(['Employee','Designation','Branch','QR status','Action'],db.rms.filter(r=>[r.id,r.name,r.branch].join(' ').toLowerCase().includes(q.toLowerCase())).map(r=>[`<div class="mini"><div class="avatar">${esc(initials(r.name))}</div><div><strong>${esc(r.name)}</strong><br><span class="muted">${esc(r.id)}</span></div></div>`,esc(r.designation),esc(r.branch),pill(r.active?'Active':'Revoked'),`<div class="row">${btn('Edit',`editRM('${r.id}')`)}${btn('QR',`qrChoice='${r.id}';go('qr')`)}</div>`]))}function filterRM(q){$('rmTable').innerHTML=rmTable(q)}function editRM(id){let r=db.rms.find(x=>x.id===id)||{id:'RM-'+uid(),name:'',branch:'',designation:'Customer Service Officer',active:true};modal(id?'Edit RM record':'New RM record',`<div class="fields"><label>Employee ID<input id="rId" value="${esc(r.id)}" ${id?'readonly':''}></label><label>Name<input id="rName" value="${esc(r.name)}"></label><label>Designation<input id="rDes" value="${esc(r.designation)}"></label><label>Branch<input id="rBranch" value="${esc(r.branch)}"></label><label>Status<select id="rActive">${selectOpts(['Active','Revoked'],r.active?'Active':'Revoked')}</select></label></div><p class="notice spaced">Transfers update current QR mapping; previously submitted feedback preserves its original RM and branch.</p>${btn('Save record',`saveRM('${id||''}')`,'primary')}`)}function saveRM(id){let rid=$('rId').value.trim(),name=$('rName').value.trim(),branch=$('rBranch').value.trim(),designation=$('rDes').value.trim();if(!/^[A-Za-z0-9-]+$/.test(rid)||!name||!branch||!designation){toast('Complete all fields; ID may contain letters, digits and hyphens.');return}if(!id&&db.rms.some(r=>r.id===rid)){toast('Employee ID already exists.');return}let r=db.rms.find(x=>x.id===id);if(r){let before=r.branch;Object.assign(r,{name,branch,designation,active:$('rActive').value==='Active'});log('RM '+rid+' updated · '+before+' → '+branch)}else{db.rms.push({id:rid,name,branch,designation,active:$('rActive').value==='Active',token:'DEMO-'+uid()});log('RM '+rid+' created')}closeModal();render();toast('Directory updated')}
+function importRM(){modal('Import demo employees',`<p class="small muted">Paste CSV with four columns: ID,Name,Branch,Designation. Simple unquoted demo values only.</p><textarea id="importData" placeholder="RM021,Sample Officer,Banani,Customer Service Officer"></textarea><div class="row spaced">${btn('Import','doImport()','primary')}</div>`)}function doImport(){let lines=$('importData').value.trim().split(/\r?\n/),count=0;for(let line of lines){let [id,name,branch,designation]=line.split(',').map(x=>x.trim());if(!id||!name||!branch||!designation||!/^[-A-Za-z0-9]+$/.test(id)||db.rms.some(r=>r.id===id))continue;db.rms.push({id,name,branch,designation,active:true,token:'DEMO-'+uid()});count++}log('Imported '+count+' demo RMs');closeModal();render();toast(count+' records imported; invalid/duplicate rows skipped')}
+function qrUrl(r){let u=new URL(db.settings.base);u.searchParams.set('q',r.token);return u.href}function qrSVG(url){let qr=new QRLib(-1,1);qr.addData(url);qr.make();let n=qr.getModuleCount(),path='';for(let r=0;r<n;r++)for(let c=0;c<n;c++)if(qr.isDark(r,c))path+=`M${c+4} ${r+4}h1v1h-1z`;return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${n+8} ${n+8}" shape-rendering="crispEdges" role="img" aria-label="QR code"><rect width="100%" height="100%" fill="white"/><path d="${path}" fill="#102c50"/></svg>`}function qrView(){let r=db.rms.find(x=>x.id===qrChoice)||db.rms[0];if(!r)return head('QR operations','QR management','Add an RM to generate QR artwork.');qrChoice=r.id;let url=qrUrl(r);return head('QR operations','QR lifecycle management','Permanent identifier, printable artwork and centrally maintained survey mapping.',btn('Export QR register','exportQR()','primary'))+`<div class="alert">Scannable QR artwork encodes a real URL string, but the default example.invalid domain is deliberately non-live. Use an approved public endpoint only after deployment.</div><div class="grid equal"><section class="card"><h2>Generate and manage</h2><label>Relationship manager<select onchange="qrChoice=this.value;render()">${db.rms.map(x=>`<option value="${x.id}" ${x.id===r.id?'selected':''}>${esc(x.name)} · ${esc(x.branch)}</option>`).join('')}</select></label><div class="statline">QR state ${pill(r.active?'Active':'Revoked')}</div><div class="statline">Token <strong>${esc(r.token)}</strong></div><label class="spaced">Survey URL<input readonly value="${esc(url)}"></label><div class="row spaced">${btn('Download SVG','downloadQR()','primary')}${btn('Download PNG','downloadQRPNG()')}${btn('Print table topper','printTopper()')}</div><div class="row spaced">${btn('Preview survey',`previewRM('${r.id}')`,'yellow')}${btn(r.active?'Revoke QR':'Reactivate QR','toggleQR()')}${btn('Replace token','replaceQR()')}</div><label class="spaced">Configured base URL<input id="baseUrl" value="${esc(db.settings.base)}"></label><p class="small muted">Updating the base changes printed URLs; in production the permanent redirect endpoint must remain stable.</p>${btn('Save base URL','saveBase()')}</section><section class="card"><h2>Table topper preview</h2><div id="topper" class="qrpreview topper"><div style="font-size:24px;font-weight:800;color:#102c50">EBL<span style="color:#e3b420"> ▰</span></div><h2>Your Feedback<br>Matters</h2><p class="small">Scan the QR code & share your experience</p>${qrSVG(url)}<strong>${esc(r.name)}</strong><p class="small muted">${esc(r.designation)}<br>${esc(r.branch)} Branch</p><div style="color:#102c50;font-size:12px;font-style:italic">Together for a better tomorrow</div><p class="small muted" style="margin-top:12px">PROTOTYPE ARTWORK</p></div></section></div><section class="card spaced"><div class="cardhead"><h2>QR register</h2>${btn('Bulk printable QR sheet','printBulk()')}</div>${table(['RM','Branch','Identifier','Status','Action'],db.rms.map(x=>[esc(x.name),esc(x.branch),esc(x.token),pill(x.active?'Active':'Revoked'),btn('Select',`qrChoice='${x.id}';render()`)]))}</section>`}function saveBase(){try{let u=new URL($('baseUrl').value.trim());if(u.protocol!=='https:')throw 0;if(u.href.length>180)throw 0;db.settings.base=u.href;log('Demo QR base URL changed');render();toast('Base URL saved')}catch{toast('Enter a valid HTTPS URL (maximum 180 characters).')}}function previewRM(id){let r=db.rms.find(x=>x.id===id);if(!r||!r.active){toast('This RM QR has been revoked. Customer access would be blocked.');return}customer.rm=id;resetSurvey();go('customer')}function selectedRM(){return db.rms.find(r=>r.id===qrChoice)}function download(name,data,type){let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([data],{type}));a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1500)}function downloadQR(){let r=selectedRM();download(r.id+'_QR.svg',qrSVG(qrUrl(r)),'image/svg+xml')}function downloadQRPNG(){let r=selectedRM(),svg=qrSVG(qrUrl(r)),img=new Image();let u=URL.createObjectURL(new Blob([svg],{type:'image/svg+xml'}));img.onload=()=>{let c=document.createElement('canvas');c.width=c.height=800;let ctx=c.getContext('2d');ctx.imageSmoothingEnabled=false;ctx.drawImage(img,0,0,800,800);c.toBlob(b=>download(r.id+'_QR.png',b,'image/png'));URL.revokeObjectURL(u)};img.onerror=()=>toast('PNG generation failed; use SVG.');img.src=u}function toggleQR(){let r=selectedRM();r.active=!r.active;log('QR '+r.id+' '+(r.active?'activated':'revoked'));render()}function replaceQR(){if(confirm('Replace token? Existing printed QR will no longer resolve in a production mapping.')){let r=selectedRM();r.token='DEMO-'+uid();log('Replaced token for '+r.id);render()}}function printTopper(){modal('Printable QR artwork',$('topper').outerHTML+`<div class="row spaced">${btn('Print / save PDF','window.print()','primary')}</div>`)}function printBulk(){modal('Bulk QR print sheet',`<div class="grid three">${db.rms.filter(r=>r.active).map(r=>`<div class="qrpreview">${qrSVG(qrUrl(r))}<strong>${esc(r.name)}</strong><div class="small">${esc(r.branch)} · ${esc(r.id)}</div></div>`).join('')}</div>${btn('Print / save PDF','window.print()','primary')}`)}
+function surveyView(){return head('Survey authoring','Survey studio','Create, clone and manage survey drafts and published versions.',btn('Create survey','editSurvey()','primary'))+`<div class="grid three">${db.surveys.map(s=>`<section class="card"><div class="row">${pill(s.status)}<span class="push muted small">v${esc(s.version)}</span></div><h2 class="spaced">${esc(s.name)}</h2><p class="muted small">${esc(s.id)} · ${esc(s.mode)} · ${s.questions.length} questions</p><div class="row spaced">${btn('Edit configuration',`editSurvey('${s.id}')`)}${btn('Clone',`cloneSurvey('${s.id}')`)}</div>${s.id==='SUR-001'?`<div class="spaced">${btn('Preview RM journey',"go('customer')",'yellow')}</div>`:''}</section>`).join('')}</div><div class="notice spaced">The studio illustrates form authoring and publishing. The dedicated RM customer preview uses the configured service/reason masters and rating threshold; arbitrary draft questions are not dynamically rendered in this prototype.</div>`}function editSurvey(id){let s=db.surveys.find(x=>x.id===id);surveyDraft=s?JSON.parse(JSON.stringify(s)):{id:'SUR-'+uid(),name:'',mode:'Anonymous',status:'Draft',version:'0.1',questions:[]};surveyEditor()}function surveyEditor(){let s=surveyDraft;modal('Survey configuration',`<div class="fields"><label class="wide">Survey name<input id="sName" value="${esc(s.name)}" oninput="surveyDraft.name=this.value"></label><label>Response mode<select onchange="surveyDraft.mode=this.value">${selectOpts(['Anonymous','Identified / OTP','Internal email'],s.mode)}</select></label><label>Lifecycle<select onchange="surveyDraft.status=this.value">${selectOpts(['Draft','Pending approval','Published','Archived'],s.status)}</select></label></div><h2 class="spaced">Question builder</h2><div>${s.questions.map((q,i)=>`<div class="formquestion"><div class="fields"><label>Question ${i+1}<input value="${esc(q.name)}" oninput="surveyDraft.questions[${i}].name=this.value"></label><label>Type<select onchange="surveyDraft.questions[${i}].type=this.value">${selectOpts(['Short text','Paragraph','Multiple choice','Checkbox','Dropdown','Star rating','Linear scale','NPS','Ranking','Date','Time','Grid','Phone'],q.type)}</select></label></div><div class="row spaced"><label style="flex-direction:row;align-items:center"><input type="checkbox" ${q.required?'checked':''} onchange="surveyDraft.questions[${i}].required=this.checked"> Required</label><span class="push"></span>${btn('Remove',`surveyDraft.questions.splice(${i},1);surveyEditor()`,'danger')}</div></div>`).join('')}</div><div class="row">${btn('+ Add question',"surveyDraft.questions.push({name:'New question',type:'Short text',required:false});surveyEditor()")}${btn('Save configuration','saveSurvey()','primary')}</div><p class="small muted spaced">Lifecycle controls are simulated; no real maker-checker or version approval is enforced.</p>`)}function saveSurvey(){let s=surveyDraft;if(!s.name.trim()||s.questions.some(q=>!q.name.trim())){toast('Enter survey and question names.');return}let i=db.surveys.findIndex(x=>x.id===s.id);if(i>=0){s.version=(parseFloat(db.surveys[i].version)+.1).toFixed(1);db.surveys[i]=s}else db.surveys.push(s);log('Saved survey '+s.id);closeModal();render();toast('Survey configuration saved')}function cloneSurvey(id){let s=JSON.parse(JSON.stringify(db.surveys.find(x=>x.id===id)));s.id='SUR-'+uid();s.name+=' (copy)';s.status='Draft';s.version='0.1';db.surveys.push(s);log('Cloned '+id);render()}
+function feedback(){let a=filtered().sort((x,y)=>new Date(y.date)-new Date(x.date));return head('Voice of customer','Feedback explorer','Verified responses, detailed review and filtered exports.',btn('Export CSV','exportFeedback()','primary'))+filters()+`<section class="card spaced"><div class="cardhead"><h2>${a.length} verified responses</h2>${btn('Export Excel (XLSX)','exportXLSX()')}</div>${table(['Reference / date','RM / branch','Service','Rating','Reason / review','Mobile'],a.map(f=>[`<strong>${esc(f.id)}</strong><br><span class="muted">${day(f.date)}</span>`,`${esc(f.rmName)}<br><span class="muted">${esc(f.branch)}</span>`,esc(f.service),stars(f.rating),`${esc(f.reason)}<br><span class="muted">${esc(f.review)}</span>`,esc(f.mobile)]))}</section>`}
+function sla(){let t=db.tickets.filter(overdue);return head('Service recovery controls','TAT & escalation','Configure proposed rating, routing and deadline rules; inspect overdue cases.',btn('Run demo escalation check','runEscalation()','primary'))+`<div class="alert">Provisional rules: 1–3 stars and CX-first assignment. TAT examples use elapsed hours, not the Bank’s approved working-day/holiday calendar. Actual scheduling and recipient matrix require approval.</div><div class="grid equal"><section class="card"><h2>Business rules</h2><div class="fields"><label>Low-rating threshold<select id="low">${selectOpts(['2','3'],String(db.settings.low))}</select></label><label>Initial routing<select id="route"><option value="cx" ${db.settings.route==='cx'?'selected':''}>CX screening first</option><option value="auto" ${db.settings.route==='auto'?'selected':''}>Automatic branch assignment</option></select></label>${['urgent','high','normal','reminder'].map(x=>`<label>${x[0].toUpperCase()+x.slice(1)} hours<input id="${x}" type="number" min="1" max="720" value="${db.settings[x]}"></label>`).join('')}</div><p class="small muted spaced">New settings apply to new cases only, except explicitly recalculated deadlines during assignment or reopening.</p>${btn('Save demo rules','saveRules()','primary')}</section><section class="card"><h2>Escalation overview</h2><div class="statline">Overdue unresolved <strong class="overdue">${t.length}</strong></div><div class="statline">Urgent cases <strong>${t.filter(x=>x.priority==='Urgent').length}</strong></div><div class="statline">Recipient matrix <strong>Pending approval</strong></div><div class="statline">Execution <strong>Manual demo check</strong></div><p class="notice spaced">In production, run persistent scheduled jobs, deduplicate alerts, calculate approved working hours and retain escalation history.</p></section></div><section class="card spaced"><h2>Overdue case register</h2>${table(['Ticket','Branch','Priority','Deadline','Status','Action'],t.map(x=>[x.id,esc(x.branch),pill(x.priority),day(x.due),pill(x.status),btn('Open',`openTicket('${x.id}','cx')`)]))}</section>`}function saveRules(){for(let x of ['urgent','high','normal','reminder']){let n=+$ (x).value;if(!Number.isFinite(n)||n<1||n>720){toast('Enter hours from 1 to 720.');return}}Object.assign(db.settings,{low:+$('low').value,route:$('route').value,urgent:+$('urgent').value,high:+$('high').value,normal:+$('normal').value,reminder:+$('reminder').value});log('Updated provisional routing/TAT rules');render();toast('Rules saved for demo')}function runEscalation(){let n=0;db.tickets.filter(overdue).forEach(t=>{if(!t.escalated){t.escalated=true;t.history.push({at:iso(new Date()),text:'Demo TAT breach escalation recorded'});notice('Email',t.branch+' / CX supervisor','TAT breach '+t.id);n++}});log('Manual escalation check · '+n+' new alerts');render();toast(n+' simulated escalation alerts created')}
+function notifications(){return head('Customer communication','Communication centre','SMS and email event history for the proposed workflow.',btn('Export event log','exportNotices()'))+`<div class="alert">No SMS or email is delivered. All events are locally recorded simulations. Customer numbers are masked in saved records.</div><div class="grid three">${[['SMS 1','OTP verification','Sent when verification is requested'],['SMS 2','Issue acknowledgement','After qualifying verified feedback'],['SMS 3','Solution communication','After CX closure'],['Email','Low-rated feedback','Notify relevant CX or branch owner'],['Email','Assignment / escalation','Notify branch, VC or supervisor'],['Call activity','Customer follow-up','Recorded in ticket activity history']].map(([a,b,c])=>card(a+' · '+b,`<p class="muted small">${c}</p>`)).join('')}</div><section class="card spaced"><h2>Simulated communication log</h2>${table(['Time','Channel','Recipient','Event','Status'],db.notices.map(n=>[day(n.at),esc(n.type),esc(n.to),esc(n.text),pill(n.status)]))}</section>`}
+function reports(){let a=filtered(),k={'RM performance':'rmName','Branch performance':'branch','Service performance':'service','Issue reasons':'reason'}[reportType];let content=k?rankCard(reportType,a.filter(f=>f[k]),k):reportType==='Ticket / TAT register'?card('Ticket / TAT register',table(['Ticket','Branch','VC','Status','Deadline','Overdue'],db.tickets.filter(t=>a.some(f=>f.id===t.feedback)).map(t=>[t.id,esc(t.branch),esc(t.vc),pill(t.status),day(t.due),overdue(t)?'Yes':'No']))):card('Feedback detail',table(['Reference','RM','Branch','Service','Rating','Date'],a.map(f=>[f.id,esc(f.rmName),esc(f.branch),esc(f.service),f.rating,day(f.date)])));return head('Management information','Reports & analytics','Filter and export locally generated feedback and operational reports.',btn('Print report','window.print()'))+filters()+`<div class="card controls spaced"><label>Report type<select onchange="reportType=this.value;render()">${selectOpts(['Feedback detail','RM performance','Branch performance','Service performance','Issue reasons','Ticket / TAT register'],reportType)}</select></label>${btn('Export report CSV','exportReport()','primary')}</div><div class="spaced">${content}</div>`}
+function masters(){let lists={Services:db.services,'Low-rating reasons':db.reasons,'Value Centers':db.vcs},a=lists[masterTab];return head('Administration','Master configuration','Configurable service categories, reasons and organizational ownership.',btn('View readiness',"go('readiness')"))+`<div class="tabrow">${Object.keys(lists).map(x=>`<button class="${masterTab===x?'active':''}" onclick="masterTab='${x}';render()">${x}</button>`).join('')}</div><section class="card"><div class="cardhead"><h2>${masterTab}</h2><span class="pill">${a.length} configured</span></div>${table(['No.','Description'],a.map((x,i)=>[i+1,esc(x)]))}<div class="controls spaced"><label>Add master item<input id="masterName" placeholder="Enter description"></label>${btn('Add item','addMaster()','primary')}</div></section><div class="grid equal spaced"><section class="card"><h2>Survey experience</h2><label>Confirmation message<textarea id="confirmMsg">${esc(db.settings.confirmation)}</textarea></label><label class="spaced" style="flex-direction:row"><input type="checkbox" id="bnToggle" ${db.settings.bangla?'checked':''}> Show Bangla language toggle</label>${btn('Save experience settings','saveExperience()','primary')}</section><section class="card"><h2>Identity & security design</h2><p class="small muted">Target roles: CX officer/supervisor, branch BOM/BSSM, VC officer, management, ICT admin and auditor.</p><p class="notice">Role selector demonstrates different workbenches only. No authentication, RBAC, encryption, WAF or server-side authorization exists in a standalone HTML file.</p></section></div><section class="card spaced"><h2>Local change activity</h2>${table(['Date','Actor (preview)','Action'],db.audit.slice(0,40).map(x=>[day(x.at),esc(x.actor),esc(x.text)]))}</section>`}function addMaster(){let n=$('masterName').value.trim(),a={Services:db.services,'Low-rating reasons':db.reasons,'Value Centers':db.vcs}[masterTab];if(!n||a.includes(n)){toast('Enter a unique description.');return}a.push(n);log('Added '+masterTab+' item');render()}function saveExperience(){db.settings.confirmation=$('confirmMsg').value.trim()||'Thank you for your feedback.';db.settings.bangla=$('bnToggle').checked;log('Updated survey experience');render();toast('Settings saved')}
+const production=['Public survey & branding','RM and organization master integration','Unique QR and attribution','QR lifecycle and revocation','Survey journey and configuration','OTP and verified submission','Ticket creation and CX screening','Branch / VC resolution and closure','TAT and escalation','SMS and email notification reliability','CX / branch / VC dashboards','MIS and export','Admin configuration and publishing','SSO / MFA and scoped access','Security and privacy','HR, SMS, SMTP, DB and monitoring integrations','Infrastructure and go-live readiness','Operational enhancements','Advanced reporting and follow-up'];function readiness(){let a=REQUIREMENTS.filter(r=>readinessFilter==='All'||r.status===readinessFilter);return head('Delivery assurance','Requirements & readiness','ICT-reported current state and target production acceptance tracking.',btn('Export requirement checklist','exportReq()','primary'))+`<div class="alert">The ICT Feedback workbook is the current-state source. This prototype is a target design only, not evidence of implemented functionality. Tick items only after actual verification.</div><div class="grid kpis">${[['Present (internal)','check'],['Partial','survey'],['Develop','settings'],['Verify','shield']].map(([s,k])=>kpi(s,REQUIREMENTS.filter(r=>r.status===s).length,k,'Original High / Medium')).join('')}</div><section class="card"><div class="cardhead"><h2>Original 40 High / Medium entries</h2><span class="pill">${REQUIREMENTS.filter(r=>db.checked['req'+r.id]).length}/40 checked</span></div><div class="tabrow">${['All','Present (internal)','Partial','Develop','Verify'].map(x=>`<button class="${readinessFilter===x?'active':''}" onclick="readinessFilter='${x}';render()">${x}</button>`).join('')}</div>${table(['Verify','Ref / priority','Feature','ICT feedback','Assessment'],a.map(r=>[`<input type="checkbox" aria-label="Verify ${esc(r.name)}" ${db.checked['req'+r.id]?'checked':''} onchange="checkReq('req${r.id}',this.checked)">`,`${r.id} · ${r.priority}`,`<strong>${esc(r.name)}</strong><br><span class="muted">${esc(r.desc)}</span>`,esc(r.feedback),pill(r.status)]))}</section><section class="card spaced"><h2>Additional production touchpoints</h2><p class="muted small">Proposed production requirements — verify/build, not assumed absent.</p>${production.map((x,i)=>`<label class="statline" style="flex-direction:row;align-items:center"><span>${i+1}. ${x}</span><input type="checkbox" ${db.checked['prod'+i]?'checked':''} onchange="checkReq('prod${i}',this.checked)"></label>`).join('')}</section><section class="card spaced"><h2>Business decisions outstanding</h2><div class="timeline">${['1–3 vs 1–2 star complaint threshold','CX screening vs automatic branch assignment','Mandatory written review and reason selection','TAT, escalation recipients and business calendar','OTP policy, consent and retention','Branch-only resolution and CX closure rules'].map(x=>`<div>${x}</div>`).join('')}</div></section>`}function checkReq(id,v){db.checked[id]=v;save();render()}
+function csv(rows){return rows.map(row=>row.map(v=>'"'+String(v??'').replace(/^[=+@-]/,"'$&").replace(/"/g,'""')+'"').join(',')).join('\r\n')}function saveCSV(n,r){download(n+'.csv','\ufeff'+csv(r),'text/csv;charset=utf-8')}function frows(a){return [['Reference','RM','Branch','Service','Rating','Reason','Review','Mobile (masked)','Date'],...a.map(f=>[f.id,f.rmName,f.branch,f.service,f.rating,f.reason,f.review,f.mobile,f.date])]}function trows(a){return [['Ticket','Feedback','Branch','VC','Priority','Status','Deadline','Overdue','Resolution'],...a.map(t=>[t.id,t.feedback,t.branch,t.vc,t.priority,t.status,t.due,overdue(t)?'Yes':'No',t.note])]}function exportFeedback(){saveCSV('EBL_Feedback_Demo',frows(filtered()))}function exportTickets(m){saveCSV('EBL_Tickets_Demo',trows(db.tickets.filter(t=>m==='cx'||(m==='branch'?t.branch===branchScope&&t.status!=='CX Screening':t.vc===vcScope&&!['CX Screening','Pending'].includes(t.status)))))}function exportRMs(){saveCSV('EBL_RM_Directory',[['ID','Name','Branch','Designation','Active'],...db.rms.map(r=>[r.id,r.name,r.branch,r.designation,r.active])])}function exportQR(){saveCSV('EBL_QR_Register',[['ID','Name','Branch','Status','URL'],...db.rms.map(r=>[r.id,r.name,r.branch,r.active?'Active':'Revoked',qrUrl(r)])])}function exportNotices(){saveCSV('EBL_Communication_Log',[['Time','Channel','Recipient','Event','Status'],...db.notices.map(n=>[n.at,n.type,n.to,n.text,n.status])])}function exportReq(){saveCSV('EBL_Requirement_Checklist',[['Ref','Priority','Feature','ICT feedback','Current status','Verified'],...REQUIREMENTS.map(r=>[r.id,r.priority,r.name,r.feedback,r.status,!!db.checked['req'+r.id]]),...production.map((p,i)=>['P'+(i+1),'Proposed',p,'Verify/build','Unverified',!!db.checked['prod'+i]])])}function exportReport(){let a=filtered(),k={'RM performance':'rmName','Branch performance':'branch','Service performance':'service','Issue reasons':'reason'}[reportType];if(k)saveCSV('EBL_Report_Demo',[['Name','Responses','Average','Low count'],...[...new Set(a.map(f=>f[k]).filter(Boolean))].map(n=>{let g=a.filter(f=>f[k]===n);return[n,g.length,avg(g).toFixed(2),g.filter(f=>f.rating<=db.settings.low).length]})]);else if(reportType==='Ticket / TAT register')saveCSV('EBL_Report_Demo',trows(db.tickets.filter(t=>a.some(f=>f.id===t.feedback))));else exportFeedback()}
+// Minimal standards-based XLSX generator: inline strings, ZIP store (no external dependency).
+function exportXLSX(){const xml=x=>String(x??'').replace(/[\x00-\x08\x0b\x0c\x0e-\x1f]/g,'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'),rows=frows(filtered());let sheet=`<?xml version="1.0" encoding="UTF-8"?><worksheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"><sheetData>${rows.map((r,i)=>`<row r="${i+1}">${r.map((v,j)=>`<c r="${String.fromCharCode(65+j)}${i+1}" t="inlineStr"><is><t xml:space="preserve">${xml(v)}</t></is></c>`).join('')}</row>`).join('')}</sheetData></worksheet>`;let files={'[Content_Types].xml':'<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/xl/workbook.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml"/><Override PartName="/xl/worksheets/sheet1.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml"/></Types>','_rels/.rels':'<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="xl/workbook.xml"/></Relationships>','xl/workbook.xml':'<workbook xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"><sheets><sheet name="Feedback" sheetId="1" r:id="rId1"/></sheets></workbook>','xl/_rels/workbook.xml.rels':'<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/worksheet" Target="worksheets/sheet1.xml"/></Relationships>','xl/worksheets/sheet1.xml':sheet};const en=new TextEncoder(),u16=n=>[n&255,n>>>8&255],u32=n=>[n&255,n>>>8&255,n>>>16&255,n>>>24&255],crc=b=>{let c=-1;for(let x of b){c^=x;for(let i=0;i<8;i++)c=c>>>1^((c&1)?0xedb88320:0)}return(c^-1)>>>0};let parts=[],central=[],offset=0,clen=0;for(let [n,v] of Object.entries(files)){let a=en.encode(n),b=en.encode(v),c=crc(b),h=new Uint8Array([...u32(0x04034b50),...u16(20),...u16(0),...u16(0),...u16(0),...u16(0),...u32(c),...u32(b.length),...u32(b.length),...u16(a.length),...u16(0),...a]);parts.push(h,b);let ch=new Uint8Array([...u32(0x02014b50),...u16(20),...u16(20),...u16(0),...u16(0),...u16(0),...u16(0),...u32(c),...u32(b.length),...u32(b.length),...u16(a.length),...u16(0),...u16(0),...u16(0),...u16(0),...u32(0),...u32(offset),...a]);central.push(ch);clen+=ch.length;offset+=h.length+b.length}let end=new Uint8Array([...u32(0x06054b50),...u16(0),...u16(0),...u16(central.length),...u16(central.length),...u32(clen),...u32(offset),...u16(0)]);download('EBL_Feedback_Demo.xlsx',new Blob([...parts,...central,end]),'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet')}
+function render(){nav();let f={overview,cx:()=>workbench('cx'),branch:()=>workbench('branch'),vc:()=>workbench('vc'),customer:customerView,surveys:surveyView,rm:rmView,qr:qrView,feedback,sla,notifications,reports,masters,readiness}[page];$('app').innerHTML=f()+`<footer class="source">Design reference: RCA & Process Improvement, 17 Nov 2026 · CX dashboard HTML prototype · ICT Feedback requirements workbook · meeting minutes. All data and workflow activity are simulated locally.</footer>`}render();
+</script></body></html>
